@@ -1,0 +1,22 @@
+﻿location;altitude (m);g (ground water fraction);PARMA 4.10 total (1e-2 n/cm2/s);EXPACS 2.15 (Federico 2010);measured (Bonner);uncertainty;(PARMA - measured)/uncertainty;PARMA/measured;PARMA/EXPACS 2.15
+Ilhabela-SP;20;g=0.10;0.954;1.06;2.95;0.11;-18.1;0.323;0.900
+Ilhabela-SP;20;g=0.15;0.859;0.96;2.95;0.11;-19.0;0.291;0.895
+Ilhabela-SP;20;g=0.20;0.799;0.89;2.95;0.11;-19.6;0.271;0.898
+Sao Jose dos Campos-SP;680;g=0.10;1.680;1.83;3.53;0.08;-23.1;0.476;0.918
+Sao Jose dos Campos-SP;680;g=0.15;1.513;1.65;3.53;0.08;-25.2;0.429;0.917
+Sao Jose dos Campos-SP;680;g=0.20;1.407;1.54;3.53;0.08;-26.5;0.399;0.914
+Itajuba-MG;1840;g=0.10;4.237;4.38;4.52;0.24;-1.2;0.937;0.967
+Itajuba-MG;1840;g=0.15;3.808;3.95;4.52;0.24;-3.0;0.842;0.964
+Itajuba-MG;1840;g=0.20;3.538;3.68;4.52;0.24;-4.1;0.783;0.961
+Itatiaia-RJ;2400;g=0.10;6.430;6.42;6.39;0.15;0.3;1.006;1.002
+Itatiaia-RJ;2400;g=0.15;5.770;5.79;6.39;0.15;-4.1;0.903;0.997
+Itatiaia-RJ;2400;g=0.20;5.357;5.39;6.39;0.15;-6.9;0.838;0.994
+
+ratio to the 2400 m site (g = 0.15);altitude (m);Bonner total;long counter;sigma;EXPACS 2.15 total;PARMA total;PARMA > 0.1 MeV;z long counter vs PARMA > 0.1 MeV
+Ilhabela-SP;20;0.462;0.291;0.081;0.166;0.149;0.149;1.75
+Sao Jose dos Campos-SP;680;0.552;0.317;0.045;0.285;0.262;0.263;1.20
+Itajuba-MG;1840;0.707;0.732;0.108;0.682;0.660;0.660;0.66
+Itatiaia-RJ;2400;1.000;1.000;0.000;1.000;1.000;1.000;-
+
+gain 20 m -> 680 m (Sao Jose dos Campos / Ilhabela);long counter;sigma;PARMA > 0.1 MeV;z;Bonner total;EXPACS 2.15 total
+SJC/ILB;1.092;0.267;1.768;-2.54;1.197;1.719

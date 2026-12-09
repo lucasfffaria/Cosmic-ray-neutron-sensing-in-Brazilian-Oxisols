@@ -1,0 +1,4 @@
+﻿case;total rho (g/cm3);mu/rho XCOM (cm2/g);T Beer-Lambert;T MCNP (uncollided);MCNP/BL;buildup (total/uncollided);result
+T0_LAT_MEDIO_BR_t000;1.19;0.07749;0.3976;0.3987;1.0026;2.299;OK
+T0_LAT_MEDIO_BR_t030;1.49;0.07915;0.3075;0.3087;1.0039;2.799;OK
+T0_REF_SILICA_t000;1.4;0.07722;0.3392;0.3402;1.0028;2.682;OK

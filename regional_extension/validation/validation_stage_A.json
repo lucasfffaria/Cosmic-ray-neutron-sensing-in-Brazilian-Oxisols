@@ -1,0 +1,213 @@
+{
+ "tests": [
+  {
+   "code": "A1",
+   "name": "frozen code (crns/)",
+   "status": "passed",
+   "critical": true,
+   "detail": "26 files identical to the original pipeline (SHA-256)",
+   "data": {}
+  },
+  {
+   "code": "A2",
+   "name": "identity of the R0 decks",
+   "status": "passed",
+   "critical": true,
+   "detail": "29/29 decks regenerated with the same physics hash as the original (mcnp_simulations/run_state.json), tables \"default (.00c, lwtr.20t)\"; identical text (except NPS/CTME) in 29/29 decks compared line by line",
+   "data": {
+    "default (.00c, lwtr.20t)": {
+     "equal": 29,
+     "total": 29,
+     "different": [],
+     "identical_text": 29,
+     "compared_text": 29
+    }
+   }
+  },
+  {
+   "code": "A3",
+   "name": "only the source changes",
+   "status": "passed",
+   "critical": true,
+   "detail": "160 regional decks differ from the corresponding R0 deck only in SI4/SP4 (energy spectrum of the source) and in the comments",
+   "data": {}
+  },
+  {
+   "code": "A4",
+   "name": "materials",
+   "status": "passed",
+   "critical": true,
+   "detail": "26 soil-theta combinations; fractions sum to 1; wet density = rho_b + theta; material cards identical to the originals in 53 decks compared (materials/materials_summary.csv)",
+   "data": {}
+  },
+  {
+   "code": "A5",
+   "name": "tables in the xsdir",
+   "status": "not verifiable",
+   "critical": false,
+   "detail": "xsdir not read; 47 ZAIDs and lwtr.20t will be checked by MCNP (ix)",
+   "data": {}
+  },
+  {
+   "code": "A6",
+   "name": "admissible theta",
+   "status": "passed",
+   "critical": false,
+   "detail": "all 21 soil-theta combinations within the porosity (theta_max: F4_LVd_MG 0.573, LAT_MEDIO_BR 0.560, NEOSSOLO_QUARTZ 0.396, P2_LVdf_SP 0.662, REF_SILICA 0.470, SITIO_GO_PUB 0.538)",
+   "data": {
+    "table": [
+     {
+      "soil": "REF_SILICA",
+      "theta": 0.1,
+      "theta_max": 0.47,
+      "admissible": true
+     },
+     {
+      "soil": "REF_SILICA",
+      "theta": 0.25,
+      "theta_max": 0.47,
+      "admissible": true
+     },
+     {
+      "soil": "REF_SILICA",
+      "theta": 0.4,
+      "theta_max": 0.47,
+      "admissible": true
+     },
+     {
+      "soil": "LAT_MEDIO_BR",
+      "theta": 0.1,
+      "theta_max": 0.56,
+      "admissible": true
+     },
+     {
+      "soil": "LAT_MEDIO_BR",
+      "theta": 0.25,
+      "theta_max": 0.56,
+      "admissible": true
+     },
+     {
+      "soil": "LAT_MEDIO_BR",
+      "theta": 0.4,
+      "theta_max": 0.56,
+      "admissible": true
+     },
+     {
+      "soil": "P2_LVdf_SP",
+      "theta": 0.1,
+      "theta_max": 0.6623,
+      "admissible": true
+     },
+     {
+      "soil": "P2_LVdf_SP",
+      "theta": 0.25,
+      "theta_max": 0.6623,
+      "admissible": true
+     },
+     {
+      "soil": "P2_LVdf_SP",
+      "theta": 0.4,
+      "theta_max": 0.6623,
+      "admissible": true
+     },
+     {
+      "soil": "F4_LVd_MG",
+      "theta": 0.1,
+      "theta_max": 0.5734,
+      "admissible": true
+     },
+     {
+      "soil": "F4_LVd_MG",
+      "theta": 0.25,
+      "theta_max": 0.5734,
+      "admissible": true
+     },
+     {
+      "soil": "F4_LVd_MG",
+      "theta": 0.4,
+      "theta_max": 0.5734,
+      "admissible": true
+     },
+     {
+      "soil": "NEOSSOLO_QUARTZ",
+      "theta": 0.05,
+      "theta_max": 0.3957,
+      "admissible": true
+     },
+     {
+      "soil": "NEOSSOLO_QUARTZ",
+      "theta": 0.1,
+      "theta_max": 0.3957,
+      "admissible": true
+     },
+     {
+      "soil": "NEOSSOLO_QUARTZ",
+      "theta": 0.25,
+      "theta_max": 0.3957,
+      "admissible": true
+     },
+     {
+      "soil": "NEOSSOLO_QUARTZ",
+      "theta": 0.35,
+      "theta_max": 0.3957,
+      "admissible": true
+     },
+     {
+      "soil": "SITIO_GO_PUB",
+      "theta": 0.15,
+      "theta_max": 0.5384,
+      "admissible": true
+     },
+     {
+      "soil": "SITIO_GO_PUB",
+      "theta": 0.22,
+      "theta_max": 0.5384,
+      "admissible": true
+     },
+     {
+      "soil": "SITIO_GO_PUB",
+      "theta": 0.28,
+      "theta_max": 0.5384,
+      "admissible": true
+     },
+     {
+      "soil": "SITIO_GO_PUB",
+      "theta": 0.34,
+      "theta_max": 0.5384,
+      "admissible": true
+     },
+     {
+      "soil": "SITIO_GO_PUB",
+      "theta": 0.4,
+      "theta_max": 0.5384,
+      "admissible": true
+     }
+    ]
+   }
+  },
+  {
+   "code": "A7",
+   "name": "PARMA spectra",
+   "status": "passed",
+   "critical": true,
+   "detail": "42 spectra with the same hash as recorded; phi_down + phi_up = phi and J_down <= phi_down at all energies (PARMA 4.10 (Sato, 2015, PLoS ONE 10: e0144679; Sato, 2016, P)",
+   "data": {}
+  },
+  {
+   "code": "A8",
+   "name": "deck syntax (lint)",
+   "status": "passed",
+   "critical": true,
+   "detail": "191 decks: <= 80 columns, ASCII, cross-references and bins checked",
+   "data": {}
+  },
+  {
+   "code": "A9",
+   "name": "reanalysis of the original MCTAL files",
+   "status": "passed",
+   "critical": true,
+   "detail": "29 cases: N_epi, N_THL and N_drf (DRF: MCTAL C1 of the original campaign) equal to the published values (tol. 0.2%) and D86 within rounding",
+   "data": {}
+  }
+ ]
+}

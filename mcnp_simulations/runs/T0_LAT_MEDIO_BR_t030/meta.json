@@ -1,0 +1,56 @@
+{
+ "id": "T0_LAT_MEDIO_BR_t030",
+ "model": "gamma",
+ "soil": "LAT_MEDIO_BR",
+ "theta": 0.3,
+ "rho_bd": 1.19,
+ "rho_total": 1.49,
+ "mass_fractions": {
+  "Al": 0.1109813154853289,
+  "Si": 0.17148270594309017,
+  "O": 0.59704757592327,
+  "H": 0.03362735329433947,
+  "Fe": 0.07540952406114626,
+  "Ti": 0.007180119387708371,
+  "Mn": 0.00030926496551955126,
+  "C": 0.003913422818791946,
+  "B": 1.1979865771812081e-05,
+  "Gd": 2.3959731543624164e-06,
+  "Sm": 2.3959731543624164e-06,
+  "Li": 7.986577181208055e-06,
+  "Cl": 2.3959731543624162e-05
+ },
+ "energy_mev": 0.662,
+ "thickness_cm": 10.0,
+ "total_distance_cm": 70.0,
+ "warnings": [],
+ "tallies": {
+  "detector": {
+   "num": 5,
+   "e": [
+    0.331,
+    0.65869,
+    0.66531
+   ]
+  }
+ },
+ "control": {
+  "tally": 5,
+  "description": "flux at the detector"
+ },
+ "case": {
+  "id": "T0_LAT_MEDIO_BR_t030",
+  "model": "gamma",
+  "study": "T0",
+  "priority": 0,
+  "title": "photon test LAT_MEDIO_BR theta=0.30",
+  "soil": "LAT_MEDIO_BR",
+  "theta": 0.3,
+  "pilot_class": null,
+  "fixed_nps": 200000,
+  "seed": 19073486328125
+ },
+ "study": "T0",
+ "priority": 0,
+ "title": "photon test LAT_MEDIO_BR theta=0.30"
+}

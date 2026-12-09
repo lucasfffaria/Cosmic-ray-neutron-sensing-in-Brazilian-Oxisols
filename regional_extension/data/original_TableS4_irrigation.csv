@@ -1,0 +1,9 @@
+# Rows of Table S4 of the supplementary document (../A1_SI.md) for the soils used in the regional extension.
+# Used only to check that the regional analysis reproduces, with R0, the published metrics.
+soil;name in Table S4;AW;theta_lim;dN/N drf (%);t drf 1000 cph (h);dN/N epi (%);t epi 1000 cph (h)
+LAT_MEDIO_BR;Average Oxisol;0.060;0.270;1.24;32.9;1.57;20.8
+P2_LVdf_SP;LVdf, SP;0.097;0.314;1.53;22.8;1.98;13.9
+F4_LVd_MG;LVAd-4, MG;0.080;0.253;1.38;27.3;1.74;17.8
+NEOSSOLO_QUARTZ;Quartzipsamment;0.050;0.075;5.94;0.9;7.90;0.5
+SITIO_BA_PIVO;Site: Bahia pivot*;0.090;0.125;5.47;1.3;7.09;0.8
+SITIO_GO_ARROZ;Site: Goiás rain-fed field*;0.110;0.275;2.16;11.0;2.78;6.7

@@ -1,0 +1,87 @@
+{
+ "_description": "Sites, epochs and geophysical parameters used to compute the incident neutron fields (PARMA 4.10). Values verified in this extension; the source of each number is given next to it. Nothing here is a spectrum measurement: these are inputs of a validated analytical model (Sato 2015, 2016).",
+ "sites": {
+  "NYC": {
+   "name": "New York (USA), sea level - reference conditions of the spectrum of Gordon et al. (2004)",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "altitude_m": 0.0,
+   "altitude_source": "sea level by definition of the reference spectrum (Gordon et al., 2004, eqs. 3-4; JEDEC JESD89A). The spectral shape was measured at Yorktown Heights (167 m, 1011.3 g/cm2, Rc = 2.00 GV; Gordon et al., 2004, Table I)",
+   "Rc_GV": 2.15,
+   "Rc_source": "OTSO 1.3.8 (Larsen et al., 2023): IGRF + Tsyganenko 89c, Kp = 1, effective vertical cutoff, 2002-11-15 12 UT",
+   "Rc_parma_db_GV": 2.343,
+   "W_period": [
+    "2002-11-15",
+    "2002-11-15"
+   ],
+   "W_note": "reference day in the month of the Yorktown Heights measurement (November 2002); the mean of November 2002 is W = 108.5"
+  },
+  "BA": {
+   "name": "COSMIC-SWAMP Bahia site (centre pivot, western Bahia)",
+   "lat": -12.22,
+   "lon": -45.4995,
+   "altitude_m": 723.0,
+   "altitude_source": "SRTM (OpenTopoData): mean of 712-729 m in the rectangle of the dataset (lat -12.247 to -12.193; lon -45.602 to -45.397; ro-crate-metadata.json of the EIDC). Public cross-check: the town of Luis Eduardo Magalhaes is at 720 m (Cidade Brasil); Oxisol profiles of the Urucuia plateau are at 780-784 m on other farms of the region (Freitas et al., 2004). The original S7 used 760 m, with no source recorded in the pipeline.",
+   "Rc_GV": 11.39,
+   "Rc_source": "OTSO 1.3.8, IGRF + TSY89c, Kp = 1, effective vertical cutoff, 2023-09-15 12 UT",
+   "Rc_parma_db_GV": 11.817,
+   "W_period": [
+    "2023-06-10",
+    "2023-12-04"
+   ],
+   "W_note": "mean of the daily PARMA indices (FFPtable.day) over the period covered by the COSMIC-SWAMP Bahia dataset (EIDC, 2025)",
+   "public_location": "Probably the centre pivot of the MATOPIBA pilot of the SWAMP project (Fazenda Rio das Pedras, Luis Eduardo Magalhaes, Bahia; 100 ha pivot, soybean and cotton, three management zones from the soil electrical conductivity; Kamienski & Visoli, 2018, Fonte magazine 20), judging from Stowell et al. (2025, MetroAgriFor), who divide the pivot into drainage zones from the SWAMP conductivity maps. Two prototypes: one on the pivot arm (used only with the arm parked) and another in a high-drainage area (EIDC supporting document)."
+  },
+  "GO": {
+   "name": "COSMIC-SWAMP Goias site (rain-fed rice, Santo Antonio de Goias)",
+   "lat": -16.4975,
+   "lon": -49.2955,
+   "altitude_m": 801.0,
+   "altitude_source": "SRTM (OpenTopoData) at the point of the dataset (EIDC box: lon -49.298 to -49.293; lat -16.500 to -16.495). Public cross-check: profiles 2 and 3 of Santos et al. (2010, Embrapa Arroz e Feijao, Documentos 258), on either side of the box, are at 801 and 795 m. The original S7 used 820 m, with no source recorded (close to the 823 m quoted for the headquarters of Fazenda Capivara, e.g. Cunha et al., 2010).",
+   "Rc_GV": 10.83,
+   "Rc_source": "OTSO 1.3.8, IGRF + TSY89c, Kp = 1, effective vertical cutoff, 2023-10-15 12 UT",
+   "Rc_parma_db_GV": 11.315,
+   "W_period": [
+    "2023-08-24",
+    "2023-12-04"
+   ],
+   "W_note": "mean of the daily PARMA indices over the period covered by the COSMIC-SWAMP Goias dataset (EIDC, 2025)",
+   "public_location": "Rain-fed rice field at Fazenda Capivara (Embrapa Arroz e Feijao); one prototype (EIDC supporting document)."
+  },
+  "PDO": {
+   "name": "Pico dos Dias Observatory (Minas Gerais) - Bonner sphere measurements (Pazianotto et al., 2017)",
+   "lat": -22.53444,
+   "lon": -45.5825,
+   "altitude_m": 1864.0,
+   "altitude_source": "Pazianotto et al. (2017), Table 4",
+   "Rc_GV": 9.7,
+   "Rc_source": "value reported by Pazianotto et al. (2017), Table 4 (OTSO 2009-09-18: 9.90 GV)",
+   "W_period": [
+    "2009-09-18",
+    "2009-09-19"
+   ],
+   "W_note": "used only in the validation of the spectrum model (2009 and 2015-08-03/04)"
+  }
+ },
+ "mcnp_near_ground_air": {
+  "note": "The MCNP atmosphere in the original S1 cases (and in the minimal regional campaign) is that of sea level: 1013.25 hPa, 25 C, 15 g/m3, scale height 8.5 km; the 0-500 m column holds 57.5 g/cm2 (59.8 g/cm2 in the US Standard Atmosphere). The 'site' cases of the extended campaign use the pressure of the site."
+ },
+ "W_scenarios": {
+  "solar_minimum": {
+   "W": 3.54,
+   "source": "mean of October 2009 (lowest monthly mean of 1996-2025 in the PARMA table)"
+  },
+  "solar_maximum": {
+   "W": 116.37,
+   "source": "mean of October 2024 (maximum of cycle 25 in the PARMA table)"
+  }
+ },
+ "cosmic_swamp_sensors": {
+  "type": "boron nitride scintillator prototypes (BN:ZnS) developed at Durham University (EIDC supporting documents)",
+  "reference_design": "Stowell et al. (2021, JINST 16, P11039; preprint arXiv:2106.06757): thin layers of 6LiF:ZnS or BN:ZnS (non-enriched BN) on a light guide coupled to a 38 mm photomultiplier; optimum HDPE moderator of 25 mm (planar) to 30 mm (cylindrical); the prototype tested used a 100 mm PVC tube filled with HDPE pellets (30 mm effective), without cadmium. Stowell et al. (2026, IEEE Access 14): the COSMIC-SWAMP sensors (BNCS) are Durham boron nitride scintillators with pulse timing discrimination. The exact geometry of the prototypes installed in Brazil has not been published.",
+  "relative_rate_CRS1000B": "48-56 % of a co-located CRS1000/B at the Sheepdrove pilot, United Kingdom (Stowell et al., 2026, IEEE Access 14, doi:10.1109/ACCESS.2026.3682125)",
+  "published_processing": "N_corr = N_raw f_p f_h f_c; f_p = exp(-(P - 1010 hPa)/130); f_h = 1 + 0.0054 h; f_c = I0/I (Jungfraujoch); IAEA function (a0 = 0.0869; a1 = 0.3720; a2 = 0.1236) x rho_b; N0 from a sampling campaign on the day of installation",
+  "public_data": "only daily water content already converted (CSV at the EIDC); no counts, pressure, N0, rho_b used, installation height or exact coordinates",
+  "use_in_this_extension": "no sensor value enters the simulations; the simulated detector is the BF3 tube of the article (assumed geometry)"
+ }
+}

@@ -1,0 +1,8 @@
+# Hertle et al., 2026. Latitude survey of neutrons and muons to determine cosmic ray neutron sensing yield. JGR Space Physics. Table 2.
+# Dorman function N = N0 [1 - exp(-alpha Rc^-kappa)], at sea level (RV Polarstern), apparent Rc.
+survey;detector;N0_s-1;alpha_GVkappa;kappa
+southbound;MNM;1.182;8.28;0.834
+southbound;CRNS Quaesta;1.938;8.52;0.847
+northbound;MNM;1.178;10.42;0.917
+northbound;CRNS Quaesta;1.931;12.24;0.985
+northbound;muon;3.449;26.9;0.825

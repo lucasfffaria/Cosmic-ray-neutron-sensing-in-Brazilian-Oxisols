@@ -1,0 +1,97 @@
+{
+ "_README": "Configuration of the regional extension (A1_CRNS_REGIONAL). Everything has a default value; normally nothing needs to be changed. The physics of the MCNP model is NOT configured here: it comes from the model library of the article (../code/model; validation test A1 checks that it regenerates the stored decks). The blocks mcnp, computer, pilots and figures and the keys campaign/refine_if_error_above, target_precision/groups_below_source and validation/stop_on_critical_failure record how the campaign was run: they are read only by the run manager of the authors, which is not part of this package.",
+ "mcnp": {
+  "executable": "",
+  "_executable": "full path of mcnp6.exe; empty = use the one of the original campaign (../mcnp_simulations/environment.json) or search for it",
+  "datapath": "",
+  "_datapath": "folder of the xsdir; empty = that of the original campaign or the DATAPATH variable",
+  "tables": "auto",
+  "_tables": "auto = the same tables as the original campaign (the regenerated R0 decks must be identical); default = .00c and lwtr.20t; xsdir = choose from the xsdir"
+ },
+ "computer": {
+  "cores": 0,
+  "_cores": "0 = all but 1",
+  "threads_per_run": 1,
+  "memory_per_process_gb": 1.0,
+  "prevent_sleep": true,
+  "delete_runtpe": true
+ },
+ "original_campaign": {
+  "simulations_folder": "../mcnp_simulations",
+  "pipeline_folder": "../code/model",
+  "_note": "paths relative to the regional_extension folder (inside Supplementary_Material). The original campaign is opened READ-ONLY (nothing is written there)."
+ },
+ "campaign": {
+  "max_priority": 2,
+  "_max_priority": "0 = validation only; 1 = + minimal campaign (R1-R3 x 5 soils); 2 = + decomposition by energy groups and sites (Bahia; Goias with the soil from public data) (recommended); 3 = + PARMA angular distribution, source-plane height, Goias with the assumed profile of S7 and flux/current convention; 4 = everything",
+  "_time": "No time limit: there is no budget of hours, no CTME card and no safety time limit. Each case runs until it completes the number of histories (NPS) planned for its target precision; the run can be interrupted and started again, and it resumes where it stopped.",
+  "main_seed": 19073486328125,
+  "_main_seed": "the same as in the original campaign (sampling correlated with R0)",
+  "replica_seed": 19073486328127,
+  "_replica_seed": "independent replicas used in the validation tests (same +2 rule as the original pilots)",
+  "refine_if_error_above": 1.25
+ },
+ "target_precision": {
+  "_note": "relative error (1 sigma) of the epithermal flux at 1.5 m (F4 tally, bin 0.5 eV-100 keV)",
+  "validation_replica_S1": 0.002,
+  "validation_trends_S8": 0.003,
+  "source_test": 0.002,
+  "minimal": 0.001,
+  "energy_groups": {
+   "G1": 0.01,
+   "G2": 0.006,
+   "G3": 0.003,
+   "G4": 0.0025,
+   "G5": 0.0025,
+   "G6": 0.0025,
+   "G7": 0.004
+  },
+  "sites": 0.0015,
+  "_sites": "site cases (ES of Bahia and ESP of Goias) used in the irrigation metrics (the original S7 had 0.22-0.24 %)",
+  "extended": 0.0025,
+  "groups_below_source": {
+   "groups": [
+    "G1",
+    "G2"
+   ],
+   "absolute_target": 0.001,
+   "min_nps": 10000000,
+   "_note": "G1 (10 meV-0.1 keV) and G2 (0.1 keV-0.1 MeV) lie below the source cutoff (0.1 MeV); emitted at 500 m, very few of these neutrons should reach the ground (that is what these cases measure), and the expected response is close to zero. A RELATIVE error on a response of ~0 would require 10^9-10^10 histories per case and convey nothing. For them the criterion is ABSOLUTE: the error of the group response stays below absolute_target (0.1 %) of the response of the full spectrum ('crns' pilot, same theta), with at least min_nps histories; if the relative target of energy_groups is reached with fewer histories, it applies."
+  }
+ },
+ "pilots": {
+  "nps": 200000,
+  "full_load": true,
+  "_note": "each pilot runs nps histories, with no time limit"
+ },
+ "validation": {
+  "stop_on_critical_failure": true,
+  "z_max_replica": 3.0,
+  "z_max_trends_S8": 3.0,
+  "chi2_p_min_source": 0.001,
+  "source_normalisation_tolerance": 1e-06,
+  "reanalysis_relative_tolerance": 0.002
+ },
+ "agronomy": {
+  "R_ref_cph": [
+   500.0,
+   1000.0,
+   2000.0
+  ],
+  "_R_ref": "reference rate over the quartz matrix (theta = 0.20) at the reference location (sea level, Rc = 2.15 GV: conditions of NYC/Gordon), as in the manuscript",
+  "depletion_fraction": 0.5,
+  "k_sigma": 2.0,
+  "field_capacity": "fc10"
+ },
+ "figures": {
+  "formats": [
+   "png",
+   "tiff",
+   "pdf",
+   "svg"
+  ],
+  "dpi_png": 1200,
+  "font": "Times New Roman",
+  "font_size_pt": 8.5
+ }
+}

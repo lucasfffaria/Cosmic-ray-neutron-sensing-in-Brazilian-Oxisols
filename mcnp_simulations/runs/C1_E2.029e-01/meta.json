@@ -1,0 +1,51 @@
+{
+ "id": "C1_E2.029e-01",
+ "model": "detector",
+ "energy_mev": 0.2029,
+ "gas": "BF3",
+ "gas_volume_cm3": 608.0489749169974,
+ "N_abs": 1.5862023895750133e-05,
+ "sphere_radius_cm": 24.012764133602456,
+ "field_area_cm2": 1811.4826663067915,
+ "geometry": {
+  "gas": "BF3",
+  "b10_enrichment": 0.96,
+  "pressure_atm": 0.66,
+  "tube_radius_cm": 2.54,
+  "active_length_cm": 30.0,
+  "al_wall_cm": 0.08,
+  "moderator_cm": 2.5,
+  "hdpe_density": 0.95,
+  "cadmium_cm": 0.0,
+  "energies_per_decade": 3,
+  "emin_mev": 1e-09,
+  "emax_mev": 20.0
+ },
+ "warnings": [],
+ "tallies": {
+  "response": {
+   "num": 4
+  },
+  "flux": {
+   "num": 14
+  }
+ },
+ "control": {
+  "tally": 4,
+  "description": "absorptions in the gas"
+ },
+ "case": {
+  "id": "C1_E2.029e-01",
+  "model": "detector",
+  "study": "C1",
+  "priority": 2,
+  "title": "detector response at 0.2029 MeV",
+  "energy_mev": 0.2029,
+  "pilot_class": "detector",
+  "pilot_coord": -0.6927179529666541,
+  "seed": 19073486328125
+ },
+ "study": "C1",
+ "priority": 2,
+ "title": "detector response at 0.2029 MeV"
+}

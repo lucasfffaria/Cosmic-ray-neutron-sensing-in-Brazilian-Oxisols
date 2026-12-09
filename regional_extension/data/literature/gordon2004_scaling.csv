@@ -1,0 +1,23 @@
+# Gordon, M.S., Goldhagen, P., Rodbell, K.P., Zabel, T.H., Tang, H.H.K., Clem, J.M., Bailey, P., 2004. IEEE Trans. Nucl. Sci. 51, 3427-3434.
+# Eq. 4: F_alt(d) = exp[(1033.7 - d)/131.3], d in g/cm2 (L_n = 131.3 +/- 1.3 g/cm2, neutrons > 10 MeV).
+# Table A-I: F_BSYD,Smid(Rc) at sea level (mean solar modulation), normalised to 1 at NYC.
+# Table I: Yorktown Heights (NY), 167 m, 1011.3 g/cm2, Rc = 2.00 GV, November 2002.
+Rc_GV;F_BSYD_Smid
+0;1.019
+1;1.018
+2;1.002
+3;0.966
+4;0.920
+5;0.873
+6;0.828
+7;0.786
+8;0.747
+9;0.712
+10;0.679
+11;0.650
+12;0.623
+13;0.598
+14;0.576
+15;0.555
+16;0.536
+17;0.518

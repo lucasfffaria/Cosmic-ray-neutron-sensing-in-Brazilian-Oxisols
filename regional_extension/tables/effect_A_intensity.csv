@@ -1,0 +1,24 @@
+﻿site;method;factor (site / sea-level reference)
+BA;PARMA J_down >0.1 MeV (ground, g=10);1.0781
+BA;PARMA flux >10 MeV (ground, g=10);1.0947
+BA;PARMA flux 1 eV-10 keV (ground, g=10);1.0878
+BA;Gordon/JEDEC: F_alt x BSYD (mean modulation);1.1175
+BA;Hertle et al. (2026) Dorman CRNS (southbound) x F_alt L=131.3;1.2820
+BA;Hertle et al. (2026) Dorman CRNS (southbound) x F_alt L=137.4;1.2455
+BA;Hertle et al. (2026) Dorman CRNS (northbound) x F_alt L=131.3;1.2897
+BA;Hertle et al. (2026) Dorman CRNS (northbound) x F_alt L=137.4;1.2531
+GO;PARMA J_down >0.1 MeV (ground, g=10);1.1889
+GO;PARMA flux >10 MeV (ground, g=10);1.2067
+GO;PARMA flux 1 eV-10 keV (ground, g=10);1.2000
+GO;Gordon/JEDEC: F_alt x BSYD (mean modulation);1.2182
+GO;Hertle et al. (2026) Dorman CRNS (southbound) x F_alt L=131.3;1.4041
+GO;Hertle et al. (2026) Dorman CRNS (southbound) x F_alt L=137.4;1.3601
+GO;Hertle et al. (2026) Dorman CRNS (northbound) x F_alt L=131.3;1.4172
+GO;Hertle et al. (2026) Dorman CRNS (northbound) x F_alt L=137.4;1.3728
+BA;PARMA solar cycle: J_down(W min)/J_down(W max);1.1100
+NYC;PARMA solar cycle: J_down(W min)/J_down(W max);1.2526
+decomposition;altitude_only (Rc and W of Bahia);1.8109
+decomposition;Rc_only (altitude and W of Bahia);0.5379
+decomposition;W_only (NYC, 2023 vs Nov 2002);1.0719
+decomposition;R2/R1 at the source plane;1.0885
+decomposition;R3/R1 at the source plane;1.1875

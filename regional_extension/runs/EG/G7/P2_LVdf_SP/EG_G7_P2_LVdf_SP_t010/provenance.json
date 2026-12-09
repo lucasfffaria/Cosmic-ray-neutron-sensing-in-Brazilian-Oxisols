@@ -1,0 +1,29 @@
+{
+ "package_version": "1.1.0",
+ "python": "3.10.6",
+ "platform": "Windows-10-10.0.26300-SP0",
+ "mcnp_exe": "C:\\mcnp6\\mcnp-6.3.0-Windows\\bin\\mcnp6.exe",
+ "mcnp_version": "Code Name & Version = mcnp6, 6.3.0, production",
+ "xsdir": "C:\\mcnp6\\MCNP_DATA\\xsdir",
+ "datapath": "C:\\mcnp6\\MCNP_DATA",
+ "tables": "default (.00c, lwtr.20t)",
+ "processes": 12,
+ "threads": 1,
+ "simulated": false,
+ "seeds": {
+  "main": 19073486328125,
+  "replicas": 19073486328127
+ },
+ "sha256_original_code": "d37250f57f20f764",
+ "parma": {
+  "program": "PARMA 4.10 (Sato, 2015, PLoS ONE 10: e0144679; Sato, 2016, PLoS ONE 11: e0160390); EXPACS: https://phits.jaea.go.jp/expacs/",
+  "sha256_subroutines_cpp": "620cab2b58bac6bf996dcc0ad9a33b7bc113a4d768eb2f17b97788a500010c1b",
+  "sha256_parma_driver_cpp": "60db5f399dfbef638f818347e87ef914fbc68c53a36dd90bb69261bd94041d14"
+ },
+ "config": null,
+ "case": "EG_G7_P2_LVdf_SP_t010",
+ "physics_hash": "0ad7606c544cebad",
+ "seed": 19073486328125,
+ "nps": 357638,
+ "target": 0.004
+}

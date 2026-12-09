@@ -1,0 +1,38 @@
+{
+ "description": "F_A of PARMA 4.10 (J_down > 0.1 MeV, g = 10) relative to 2.15 GV at sea level, with the same W; grid of Rc 0-16 GV (step 0.5) and altitude 0-1500 m (step 50 m) with the atmospheric depth of the PARMA standard atmosphere; W = mean of the W of the two sites",
+ "W_sites": {
+  "BA": 82.05,
+  "GO": 84.44
+ },
+ "decomposition": {
+  "W": 83.24,
+  "BA": {
+   "rigidity_only_sea_level": 0.581,
+   "altitude_only_at_site_rigidity": 1.859,
+   "altitude_only_at_2_15GV": 1.947,
+   "site": 1.08
+  },
+  "GO": {
+   "rigidity_only_sea_level": 0.597,
+   "altitude_only_at_site_rigidity": 1.99,
+   "altitude_only_at_2_15GV": 2.088,
+   "site": 1.187
+  }
+ },
+ "check": {
+  "BA": {
+   "W": 82.05,
+   "F_A_program": 1.078,
+   "F_A_table_S11": 1.0781,
+   "difference_pct": -0.005
+  },
+  "GO": {
+   "W": 84.44,
+   "F_A_program": 1.1889,
+   "F_A_table_S11": 1.1889,
+   "difference_pct": -0.002
+  }
+ },
+ "sha256_subroutines_cpp": "620cab2b58bac6bf996dcc0ad9a33b7bc113a4d768eb2f17b97788a500010c1b",
+ "sha256_parma_grid_cpp": "5e60d35838ee5deda064019f947971fd8410b8bc65814e48b504e3f705de9ca7"
+}

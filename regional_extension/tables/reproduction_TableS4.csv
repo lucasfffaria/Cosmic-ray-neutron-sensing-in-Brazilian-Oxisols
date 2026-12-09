@@ -1,0 +1,13 @@
+﻿soil;window;dN/N R0 (%);dN/N Table S4 (%);hours 1000 cph R0;hours Table S4;equal within rounding
+LAT_MEDIO_BR;N_drf;1.241;1.24;32.81;32.9;yes
+LAT_MEDIO_BR;N_epi;1.574;1.57;20.79;20.8;yes
+P2_LVdf_SP;N_drf;1.524;1.53;22.90;22.8;yes
+P2_LVdf_SP;N_epi;1.977;1.98;13.88;13.9;yes
+F4_LVd_MG;N_drf;1.386;1.38;27.24;27.3;yes
+F4_LVd_MG;N_epi;1.738;1.74;17.84;17.8;yes
+NEOSSOLO_QUARTZ;N_drf;5.942;5.94;0.95;0.9;yes
+NEOSSOLO_QUARTZ;N_epi;7.900;7.90;0.49;0.5;yes
+SITIO_BA_PIVO;N_drf;5.468;5.47;1.34;1.3;yes
+SITIO_BA_PIVO;N_epi;7.094;7.09;0.77;0.8;yes
+SITIO_GO_ARROZ;N_drf;2.153;2.16;11.02;11.0;yes
+SITIO_GO_ARROZ;N_epi;2.775;2.78;6.73;6.7;yes

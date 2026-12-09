@@ -1,0 +1,106 @@
+{
+ "_note": "Recorded when the campaign was run. The folder names under config/original_campaign are those of the project layout at that time (now ../mcnp_simulations and ../code/model), and sha256_original_code identifies the files of the model code as they were then, before the code was translated to English (it does not match the files of ../code/model; the translated code regenerates the stored decks card by card, see validation test A1). The value of config/agronomy/field_capacity is written with the present name of that code in the model library (fc10; it was cc10 when the runs were made).",
+ "package_version": "1.1.0",
+ "python": "3.10.6",
+ "platform": "Windows-10-10.0.26300-SP0",
+ "mcnp_exe": "C:\\mcnp6\\mcnp-6.3.0-Windows\\bin\\mcnp6.exe",
+ "mcnp_version": "Code Name & Version = mcnp6, 6.3.0, production",
+ "xsdir": "C:\\mcnp6\\MCNP_DATA\\xsdir",
+ "datapath": "C:\\mcnp6\\MCNP_DATA",
+ "tables": "default (.00c, lwtr.20t)",
+ "processes": 12,
+ "threads": 1,
+ "simulated": false,
+ "seeds": {
+  "main": 19073486328125,
+  "replicas": 19073486328127
+ },
+ "sha256_original_code": "d37250f57f20f764",
+ "parma": {
+  "program": "PARMA 4.10 (Sato, 2015, PLoS ONE 10: e0144679; Sato, 2016, PLoS ONE 11: e0160390); EXPACS: https://phits.jaea.go.jp/expacs/",
+  "sha256_subroutines_cpp": "620cab2b58bac6bf996dcc0ad9a33b7bc113a4d768eb2f17b97788a500010c1b",
+  "sha256_parma_driver_cpp": "60db5f399dfbef638f818347e87ef914fbc68c53a36dd90bb69261bd94041d14"
+ },
+ "config": {
+  "mcnp": {
+   "executable": "",
+   "datapath": "",
+   "tables": "auto"
+  },
+  "computer": {
+   "cores": 0,
+   "threads_per_run": 1,
+   "memory_per_process_gb": 1.0,
+   "prevent_sleep": true,
+   "delete_runtpe": true
+  },
+  "original_campaign": {
+   "simulations_folder": "../3_material_suplementar/simulacoes_MCNP",
+   "pipeline_folder": "../3_material_suplementar/codigos/pipeline_MCNP"
+  },
+  "campaign": {
+   "max_priority": 2,
+   "main_seed": 19073486328125,
+   "replica_seed": 19073486328127,
+   "refine_if_error_above": 1.25
+  },
+  "target_precision": {
+   "validation_replica_S1": 0.002,
+   "validation_trends_S8": 0.003,
+   "source_test": 0.002,
+   "minimal": 0.001,
+   "energy_groups": {
+    "G1": 0.01,
+    "G2": 0.006,
+    "G3": 0.003,
+    "G4": 0.0025,
+    "G5": 0.0025,
+    "G6": 0.0025,
+    "G7": 0.004
+   },
+   "sites": 0.0015,
+   "extended": 0.0025,
+   "groups_below_source": {
+    "groups": [
+     "G1",
+     "G2"
+    ],
+    "absolute_target": 0.001,
+    "min_nps": 10000000
+   }
+  },
+  "pilots": {
+   "nps": 200000,
+   "full_load": true
+  },
+  "validation": {
+   "stop_on_critical_failure": true,
+   "z_max_replica": 3.0,
+   "z_max_trends_S8": 3.0,
+   "chi2_p_min_source": 0.001,
+   "source_normalisation_tolerance": 1e-06,
+   "reanalysis_relative_tolerance": 0.002
+  },
+  "agronomy": {
+   "R_ref_cph": [
+    500.0,
+    1000.0,
+    2000.0
+   ],
+   "depletion_fraction": 0.5,
+   "k_sigma": 2.0,
+   "field_capacity": "fc10"
+  },
+  "figures": {
+   "formats": [
+    "png",
+    "tiff",
+    "pdf",
+    "svg"
+   ],
+   "dpi_png": 1200,
+   "font": "Times New Roman",
+   "font_size_pt": 8.5
+  }
+ }
+}

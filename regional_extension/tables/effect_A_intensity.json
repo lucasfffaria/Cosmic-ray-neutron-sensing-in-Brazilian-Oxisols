@@ -1,0 +1,57 @@
+{
+ "BA": {
+  "factors": {
+   "PARMA J_down >0.1 MeV (ground, g=10)": 1.0780876962205697,
+   "PARMA flux >10 MeV (ground, g=10)": 1.0946733529055224,
+   "PARMA flux 1 eV-10 keV (ground, g=10)": 1.0877583120663619,
+   "Gordon/JEDEC: F_alt x BSYD (mean modulation)": 1.1174869301039418,
+   "Hertle et al. (2026) Dorman CRNS (southbound) x F_alt L=131.3": 1.2819523562185717,
+   "Hertle et al. (2026) Dorman CRNS (southbound) x F_alt L=137.4": 1.2455498740820188,
+   "Hertle et al. (2026) Dorman CRNS (northbound) x F_alt L=131.3": 1.28974563573022,
+   "Hertle et al. (2026) Dorman CRNS (northbound) x F_alt L=137.4": 1.2531218546375615
+  },
+  "min": 1.0780876962205697,
+  "max": 1.28974563573022,
+  "parma": 1.0780876962205697,
+  "Rc": 11.39,
+  "Rc_ref": 2.15,
+  "d": 948.031081,
+  "d_ref": 1033.227453
+ },
+ "GO": {
+  "factors": {
+   "PARMA J_down >0.1 MeV (ground, g=10)": 1.1889221680918964,
+   "PARMA flux >10 MeV (ground, g=10)": 1.2067361407247559,
+   "PARMA flux 1 eV-10 keV (ground, g=10)": 1.200012792051882,
+   "Gordon/JEDEC: F_alt x BSYD (mean modulation)": 1.218207084397915,
+   "Hertle et al. (2026) Dorman CRNS (southbound) x F_alt L=131.3": 1.4040555473925658,
+   "Hertle et al. (2026) Dorman CRNS (southbound) x F_alt L=137.4": 1.3600938899682569,
+   "Hertle et al. (2026) Dorman CRNS (northbound) x F_alt L=131.3": 1.4172052244936486,
+   "Hertle et al. (2026) Dorman CRNS (northbound) x F_alt L=137.4": 1.3728318443272933
+  },
+  "min": 1.1889221680918964,
+  "max": 1.4172052244936486,
+  "parma": 1.1889221680918964,
+  "Rc": 10.83,
+  "Rc_ref": 2.15,
+  "d": 939.146701,
+  "d_ref": 1033.227453
+ },
+ "solar_cycle": {
+  "BA": {
+   "min_over_max": 1.1100184875804333,
+   "half_amplitude": 0.05214100645468372
+  },
+  "NYC": {
+   "min_over_max": 1.2525875981010084,
+   "half_amplitude": 0.11213219779508084
+  }
+ },
+ "source_plane_decomposition": {
+  "altitude_only (Rc and W of Bahia)": 1.8109325633447428,
+  "Rc_only (altitude and W of Bahia)": 0.5379493724031567,
+  "W_only (NYC, 2023 vs Nov 2002)": 1.0719312013061044,
+  "R2/R1 at the source plane": 1.0885097478151076,
+  "R3/R1 at the source plane": 1.1875250343764485
+ }
+}

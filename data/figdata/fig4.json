@@ -1,0 +1,652 @@
+{
+ "a": {
+  "with_LW": {
+   "theta": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.5
+   ],
+   "N_rel": [
+    1.2768,
+    1.18613,
+    1.12747,
+    1.08213,
+    1.0496,
+    1.02293,
+    1.0,
+    0.982933,
+    0.968,
+    0.943467
+   ]
+  },
+  "without_LW": {
+   "theta": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6
+   ],
+   "N_rel": [
+    1.43413,
+    1.21173,
+    1.10667,
+    1.04427,
+    1.0032,
+    0.973333
+   ]
+  },
+  "arrow": {
+   "theta_from": 0.2,
+   "theta_to": 0.388717,
+   "N_rel": 1.0496,
+   "dtheta_eq": 0.188717,
+   "rhoLW": 0.140359
+  },
+  "LW": 0.118024
+ },
+ "b": [
+  {
+   "name": "Average Oxisol",
+   "theta_pred": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "F_wH": [
+    1.14176,
+    1.18973,
+    1.2377,
+    1.28567,
+    1.33365,
+    1.38162,
+    1.42959,
+    1.47757
+   ],
+   "theta_sim": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "F_sim": [
+    1.14887,
+    1.20789,
+    1.24464,
+    1.3059,
+    1.34453,
+    1.39973,
+    1.48718,
+    1.53522
+   ]
+  },
+  {
+   "name": "LVAd-4 (MG)",
+   "theta_pred": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "F_wH": [
+    1.21234,
+    1.26745,
+    1.32256,
+    1.37766,
+    1.43277,
+    1.48788,
+    1.54298,
+    1.59809
+   ],
+   "theta_sim": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3
+   ],
+   "F_sim": [
+    1.22271,
+    1.27868,
+    1.34123,
+    1.40207,
+    1.45513,
+    1.53657,
+    1.6234
+   ]
+  },
+  {
+   "name": "LVdf (SP)",
+   "theta_pred": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "F_wH": [
+    1.17744,
+    1.2346,
+    1.29176,
+    1.34891,
+    1.40607,
+    1.46323,
+    1.52039,
+    1.57754
+   ],
+   "theta_sim": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "F_sim": [
+    1.17798,
+    1.23253,
+    1.29496,
+    1.35951,
+    1.42502,
+    1.50375,
+    1.58366,
+    1.64136
+   ]
+  },
+  {
+   "name": "LVwf (SP)",
+   "theta_pred": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "F_wH": [
+    1.16116,
+    1.2204,
+    1.27965,
+    1.33889,
+    1.39813,
+    1.45737,
+    1.51662,
+    1.57586
+   ],
+   "theta_sim": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "F_sim": [
+    1.15339,
+    1.21433,
+    1.27636,
+    1.33174,
+    1.40723,
+    1.48677,
+    1.55157,
+    1.64632
+   ]
+  }
+ ],
+ "c": {
+  "soils": [
+   {
+    "name": "Ultisol",
+    "group": "Ultisol (Argissolo)",
+    "rhoLW": 0.0589414,
+    "additive": 0.027867,
+    "mass_fraction": 0.0122897,
+    "closed_form": 0.0126041,
+    "paired": null
+   },
+   {
+    "name": "LVd-1 (MG)",
+    "group": "Oxisols (Latossolos)",
+    "rhoLW": 0.218349,
+    "additive": 0.140432,
+    "mass_fraction": 0.00662654,
+    "closed_form": 0.132504,
+    "paired": null
+   },
+   {
+    "name": "LVdf-2 (MG)",
+    "group": "Oxisols (Latossolos)",
+    "rhoLW": 0.142365,
+    "additive": 0.0802566,
+    "mass_fraction": 0.00848136,
+    "closed_form": 0.0699308,
+    "paired": null
+   },
+   {
+    "name": "LVd-3 (MG)",
+    "group": "Oxisols (Latossolos)",
+    "rhoLW": 0.204902,
+    "additive": 0.136815,
+    "mass_fraction": 0.00619189,
+    "closed_form": 0.129555,
+    "paired": null
+   },
+   {
+    "name": "LVAd-4 (MG)",
+    "group": "Oxisols (Latossolos)",
+    "rhoLW": 0.181657,
+    "additive": 0.0958463,
+    "mass_fraction": 0.00511022,
+    "closed_form": 0.0892235,
+    "paired": 0.0986406
+   },
+   {
+    "name": "LAd-5 (ES)",
+    "group": "Oxisols (Latossolos)",
+    "rhoLW": 0.0847042,
+    "additive": 0.0321331,
+    "mass_fraction": 0.00893124,
+    "closed_form": 0.0224098,
+    "paired": null
+   },
+   {
+    "name": "LVd-6 (MG)",
+    "group": "Oxisols (Latossolos)",
+    "rhoLW": 0.149508,
+    "additive": 0.099602,
+    "mass_fraction": 0.00819535,
+    "closed_form": 0.0902761,
+    "paired": null
+   },
+   {
+    "name": "LVAd-7 (MG)",
+    "group": "Oxisols (Latossolos)",
+    "rhoLW": 0.11195,
+    "additive": 0.0524856,
+    "mass_fraction": 0.00719943,
+    "closed_form": 0.0435867,
+    "paired": null
+   },
+   {
+    "name": "Oxisol, HYBRAS",
+    "group": "Oxisols (Latossolos)",
+    "rhoLW": 0.111306,
+    "additive": 0.051318,
+    "mass_fraction": 0.00682951,
+    "closed_form": 0.040488,
+    "paired": null
+   },
+   {
+    "name": "Average Oxisol",
+    "group": "Oxisols (Latossolos)",
+    "rhoLW": 0.140449,
+    "additive": 0.0613747,
+    "mass_fraction": 0.00531923,
+    "closed_form": 0.0562915,
+    "paired": 0.0615617
+   },
+   {
+    "name": "Quartzipsamment",
+    "group": "Quartzipsamment",
+    "rhoLW": 0.0093633,
+    "additive": 0.00648121,
+    "mass_fraction": 0.0055729,
+    "closed_form": 0.000627879,
+    "paired": null
+   },
+   {
+    "name": "LAdx (BA)",
+    "group": "Oxisols (Latossolos)",
+    "rhoLW": 0.0632187,
+    "additive": 0.0230364,
+    "mass_fraction": 0.0138663,
+    "closed_form": 0.00972814,
+    "paired": null
+   },
+   {
+    "name": "LVdf (SP)",
+    "group": "Oxisols (Latossolos)",
+    "rhoLW": 0.142712,
+    "additive": 0.0940836,
+    "mass_fraction": 0.0139905,
+    "closed_form": 0.0764653,
+    "paired": 0.0836387
+   },
+   {
+    "name": "LVwf (SP)",
+    "group": "Oxisols (Latossolos)",
+    "rhoLW": 0.127311,
+    "additive": 0.0852566,
+    "mass_fraction": 0.014897,
+    "closed_form": 0.0686353,
+    "paired": 0.0769251
+   },
+   {
+    "name": "LBd (PR)",
+    "group": "Oxisols (Latossolos)",
+    "rhoLW": 0.118666,
+    "additive": 0.0959298,
+    "mass_fraction": 0.00626181,
+    "closed_form": 0.0827204,
+    "paired": null
+   }
+  ],
+  "us_soils": [
+   {
+    "name": "EUA_11",
+    "rhoLW": 0.0366472,
+    "additive": 0.0330575,
+    "mass_fraction": 0.0269729,
+    "closed_form": 0.00624338
+   },
+   {
+    "name": "EUA_14",
+    "rhoLW": 0.0752482,
+    "additive": 0.0474751,
+    "mass_fraction": 0.0297423,
+    "closed_form": 0.0157067
+   },
+   {
+    "name": "EUA_17",
+    "rhoLW": 0.0826722,
+    "additive": 0.0624405,
+    "mass_fraction": 0.0407281,
+    "closed_form": 0.0195528
+   },
+   {
+    "name": "EUA_20",
+    "rhoLW": 0.0559316,
+    "additive": 0.0437827,
+    "mass_fraction": 0.031569,
+    "closed_form": 0.0110962
+   },
+   {
+    "name": "EUA_27",
+    "rhoLW": 0.0449602,
+    "additive": 0.0410894,
+    "mass_fraction": 0.028388,
+    "closed_form": 0.009092
+   },
+   {
+    "name": "EUA_43",
+    "rhoLW": 0.00388034,
+    "additive": 0.0084003,
+    "mass_fraction": 0.00695304,
+    "closed_form": 0.000660774
+   }
+  ],
+  "note": "estimate minus true water content (m3 m-3) at the irrigation threshold (US soils at theta = 0.20), calibration transferred from the simulated soils without structural water"
+ },
+ "d": [
+  {
+   "name": "Quartzipsamment",
+   "group": "Quartzipsamment",
+   "rhoLW": 0.0093633,
+   "depletion": 0.025,
+   "desilets_no_LW_pct": -25.6632,
+   "desilets_pct": -30.9609,
+   "additive_pct": -10.4684,
+   "mass_fraction_pct": -9.54228,
+   "desilets_no_LW": -0.00641581,
+   "desilets": -0.00774022,
+   "additive": -0.00261709,
+   "mass_fraction": -0.00238557
+  },
+  {
+   "name": "Site: Bahia pivot",
+   "group": "COSMIC-SWAMP sites",
+   "rhoLW": 0.0503353,
+   "depletion": 0.045,
+   "desilets_no_LW_pct": 18.8732,
+   "desilets_pct": 1.59136,
+   "additive_pct": 2.18057,
+   "mass_fraction_pct": 2.03561,
+   "desilets_no_LW": 0.00849296,
+   "desilets": 0.000716111,
+   "additive": 0.000981258,
+   "mass_fraction": 0.000916023
+  },
+  {
+   "name": "Ultisol",
+   "group": "Ultisol (Argissolo)",
+   "rhoLW": 0.0589414,
+   "depletion": 0.0485,
+   "desilets_no_LW_pct": 29.1042,
+   "desilets_pct": 15.1448,
+   "additive_pct": 6.22363,
+   "mass_fraction_pct": 4.94865,
+   "desilets_no_LW": 0.0141155,
+   "desilets": 0.00734525,
+   "additive": 0.00301846,
+   "mass_fraction": 0.0024001
+  },
+  {
+   "name": "LAdx (BA)",
+   "group": "Oxisols (Latossolos)",
+   "rhoLW": 0.0632187,
+   "depletion": 0.025,
+   "desilets_no_LW_pct": 23.567,
+   "desilets_pct": 5.46109,
+   "additive_pct": 4.12263,
+   "mass_fraction_pct": 3.82896,
+   "desilets_no_LW": 0.00589175,
+   "desilets": 0.00136527,
+   "additive": 0.00103066,
+   "mass_fraction": 0.00095724
+  },
+  {
+   "name": "LAd-5 (ES)",
+   "group": "Oxisols (Latossolos)",
+   "rhoLW": 0.0847042,
+   "depletion": 0.04,
+   "desilets_no_LW_pct": 37.3226,
+   "desilets_pct": 18.7487,
+   "additive_pct": 6.05531,
+   "mass_fraction_pct": 3.81185,
+   "desilets_no_LW": 0.014929,
+   "desilets": 0.00749946,
+   "additive": 0.00242212,
+   "mass_fraction": 0.00152474
+  },
+  {
+   "name": "Oxisol, HYBRAS",
+   "group": "Oxisols (Latossolos)",
+   "rhoLW": 0.111306,
+   "depletion": 0.0485,
+   "desilets_no_LW_pct": 44.9259,
+   "desilets_pct": 24.5475,
+   "additive_pct": 6.81823,
+   "mass_fraction_pct": 2.23289,
+   "desilets_no_LW": 0.0217891,
+   "desilets": 0.0119056,
+   "additive": 0.00330684,
+   "mass_fraction": 0.00108295
+  },
+  {
+   "name": "LVAd-7 (MG)",
+   "group": "Oxisols (Latossolos)",
+   "rhoLW": 0.11195,
+   "depletion": 0.04,
+   "desilets_no_LW_pct": 44.506,
+   "desilets_pct": 22.6439,
+   "additive_pct": 3.15483,
+   "mass_fraction_pct": -1.98997,
+   "desilets_no_LW": 0.0178024,
+   "desilets": 0.00905757,
+   "additive": 0.00126193,
+   "mass_fraction": -0.000795988
+  },
+  {
+   "name": "LBd (PR)",
+   "group": "Oxisols (Latossolos)",
+   "rhoLW": 0.118666,
+   "depletion": 0.01,
+   "desilets_no_LW_pct": 53.3638,
+   "desilets_pct": 33.6912,
+   "additive_pct": 7.12043,
+   "mass_fraction_pct": -3.84397,
+   "desilets_no_LW": 0.00533638,
+   "desilets": 0.00336912,
+   "additive": 0.000712043,
+   "mass_fraction": -0.000384397
+  },
+  {
+   "name": "Site: Goiás field",
+   "group": "COSMIC-SWAMP sites",
+   "rhoLW": 0.126348,
+   "depletion": 0.055,
+   "desilets_no_LW_pct": 48.2211,
+   "desilets_pct": 24.9099,
+   "additive_pct": 4.92338,
+   "mass_fraction_pct": -1.72308,
+   "desilets_no_LW": 0.0265216,
+   "desilets": 0.0137004,
+   "additive": 0.00270786,
+   "mass_fraction": -0.000947693
+  },
+  {
+   "name": "LVwf (SP)",
+   "group": "Oxisols (Latossolos)",
+   "rhoLW": 0.127311,
+   "depletion": 0.045,
+   "desilets_no_LW_pct": 51.9524,
+   "desilets_pct": 29.464,
+   "additive_pct": 6.19551,
+   "mass_fraction_pct": -2.1394,
+   "desilets_no_LW": 0.0233786,
+   "desilets": 0.0132588,
+   "additive": 0.00278798,
+   "mass_fraction": -0.000962729
+  },
+  {
+   "name": "Average Oxisol",
+   "group": "Oxisols (Latossolos)",
+   "rhoLW": 0.140449,
+   "depletion": 0.03,
+   "desilets_no_LW_pct": 52.1016,
+   "desilets_pct": 25.7213,
+   "additive_pct": 6.81852,
+   "mass_fraction_pct": 0.615744,
+   "desilets_no_LW": 0.0156305,
+   "desilets": 0.0077164,
+   "additive": 0.00204555,
+   "mass_fraction": 0.000184723
+  },
+  {
+   "name": "LVdf-2 (MG)",
+   "group": "Oxisols (Latossolos)",
+   "rhoLW": 0.142365,
+   "depletion": 0.04,
+   "desilets_no_LW_pct": 52.7458,
+   "desilets_pct": 24.778,
+   "additive_pct": 2.22934,
+   "mass_fraction_pct": -6.86728,
+   "desilets_no_LW": 0.0210983,
+   "desilets": 0.00991121,
+   "additive": 0.000891737,
+   "mass_fraction": -0.00274691
+  },
+  {
+   "name": "LVdf (SP)",
+   "group": "Oxisols (Latossolos)",
+   "rhoLW": 0.142712,
+   "depletion": 0.0485,
+   "desilets_no_LW_pct": 53.4672,
+   "desilets_pct": 29.3555,
+   "additive_pct": 6.43852,
+   "mass_fraction_pct": -2.59594,
+   "desilets_no_LW": 0.0259316,
+   "desilets": 0.0142374,
+   "additive": 0.00312268,
+   "mass_fraction": -0.00125903
+  },
+  {
+   "name": "LVd-6 (MG)",
+   "group": "Oxisols (Latossolos)",
+   "rhoLW": 0.149508,
+   "depletion": 0.04,
+   "desilets_no_LW_pct": 54.8422,
+   "desilets_pct": 30.87,
+   "additive_pct": 6.34322,
+   "mass_fraction_pct": -4.00137,
+   "desilets_no_LW": 0.0219369,
+   "desilets": 0.012348,
+   "additive": 0.00253729,
+   "mass_fraction": -0.00160055
+  },
+  {
+   "name": "LVAd-4 (MG)",
+   "group": "Oxisols (Latossolos)",
+   "rhoLW": 0.181657,
+   "depletion": 0.04,
+   "desilets_no_LW_pct": 60.2034,
+   "desilets_pct": 29.7776,
+   "additive_pct": 9.08119,
+   "mass_fraction_pct": -0.856056,
+   "desilets_no_LW": 0.0240814,
+   "desilets": 0.011911,
+   "additive": 0.00363247,
+   "mass_fraction": -0.000342422
+  },
+  {
+   "name": "LVd-3 (MG)",
+   "group": "Oxisols (Latossolos)",
+   "rhoLW": 0.204902,
+   "depletion": 0.0405,
+   "desilets_no_LW_pct": 65.89,
+   "desilets_pct": 36.4206,
+   "additive_pct": 14.0954,
+   "mass_fraction_pct": 0.503881,
+   "desilets_no_LW": 0.0266855,
+   "desilets": 0.0147503,
+   "additive": 0.00570862,
+   "mass_fraction": 0.000204072
+  },
+  {
+   "name": "LVd-1 (MG)",
+   "group": "Oxisols (Latossolos)",
+   "rhoLW": 0.218349,
+   "depletion": 0.04,
+   "desilets_no_LW_pct": 62.5854,
+   "desilets_pct": 30.4666,
+   "additive_pct": 6.77996,
+   "mass_fraction_pct": -7.14152,
+   "desilets_no_LW": 0.0250342,
+   "desilets": 0.0121866,
+   "additive": 0.00271198,
+   "mass_fraction": -0.00285661
+  }
+ ]
+}

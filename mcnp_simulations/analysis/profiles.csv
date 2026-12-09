@@ -1,0 +1,9 @@
+﻿case;profile;equivalent theta (from the S1 curve);CF-weighted mean;simple mean 0-D86;D86 soil (cm)
+S4_LAT_MEDIO_BR_seca10;0-10 cm: 0.240 / bottom 0.300;0.2543;0.2511;0.2455;12
+S4_LAT_MEDIO_BR_umed05;0-5 cm: 0.300 / bottom 0.240;0.275;0.2771;0.265;12.1
+S4_LAT_MEDIO_BR_umed10;0-10 cm: 0.300 / bottom 0.240;0.2886;0.2898;0.2945;11.6
+S4_LAT_MEDIO_BR_umed20;0-20 cm: 0.300 / bottom 0.240;0.2968;0.2969;0.3;11.2
+S4_NEOSSOLO_QUARTZ_seca10;0-10 cm: 0.050 / bottom 0.100;0.07698;0.07608;0.07917;24.9
+S4_NEOSSOLO_QUARTZ_umed05;0-5 cm: 0.100 / bottom 0.050;0.06733;0.06367;0.05893;29
+S4_NEOSSOLO_QUARTZ_umed10;0-10 cm: 0.100 / bottom 0.050;0.08031;0.07548;0.06786;28.1
+S4_NEOSSOLO_QUARTZ_umed20;0-20 cm: 0.100 / bottom 0.050;0.09297;0.08949;0.09;25.9

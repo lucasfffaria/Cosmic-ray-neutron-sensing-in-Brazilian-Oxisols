@@ -1,0 +1,12 @@
+{
+ "exe": "C:\\mcnp6\\mcnp-6.3.0-Windows\\bin\\mcnp6.exe",
+ "simulated": false,
+ "datapath": "C:\\mcnp6\\MCNP_DATA",
+ "xsdir": "C:\\mcnp6\\MCNP_DATA\\xsdir",
+ "version": "",
+ "cores": 23,
+ "memory_gb": 15.77865982055664,
+ "processes": 12,
+ "threads": 1,
+ "notes": []
+}

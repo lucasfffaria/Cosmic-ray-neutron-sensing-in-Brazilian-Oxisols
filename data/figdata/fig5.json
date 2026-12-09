@@ -1,0 +1,216 @@
+{
+ "rows": [
+  {
+   "name": "Quartzipsamment",
+   "group": "Quartzipsamment",
+   "retention_estimated": false,
+   "t_drf_h": {
+    "500": 1.89793,
+    "1000": 0.948965,
+    "2000": 0.474482
+   },
+   "t_epi_1000_h": 0.49455,
+   "AW_in_D86_mm": 13.35,
+   "two_sigma_24h_mm": 1.22123
+  },
+  {
+   "name": "Site: Bahia centre pivot",
+   "group": "COSMIC-SWAMP sites",
+   "retention_estimated": false,
+   "t_drf_h": {
+    "500": 2.67502,
+    "1000": 1.33751,
+    "2000": 0.668754
+   },
+   "t_epi_1000_h": 0.77209,
+   "AW_in_D86_mm": 17.775,
+   "two_sigma_24h_mm": 1.8865
+  },
+  {
+   "name": "Ultisol (HYBRAS mean)",
+   "group": "Ultisol (Argissolo)",
+   "retention_estimated": false,
+   "t_drf_h": {
+    "500": 8.32682,
+    "1000": 4.16341,
+    "2000": 2.0817
+   },
+   "t_epi_1000_h": 2.5765,
+   "AW_in_D86_mm": 13.678,
+   "two_sigma_24h_mm": 2.60976
+  },
+  {
+   "name": "LAdx, Bahia",
+   "group": "Oxisols (Latossolos)",
+   "retention_estimated": false,
+   "t_drf_h": {
+    "500": 15.2958,
+    "1000": 7.64791,
+    "2000": 3.82396
+   },
+   "t_epi_1000_h": 4.51506,
+   "AW_in_D86_mm": 7.89,
+   "two_sigma_24h_mm": 2.11499
+  },
+  {
+   "name": "LAd-5, Espírito Santo",
+   "group": "Oxisols (Latossolos)",
+   "retention_estimated": true,
+   "t_drf_h": {
+    "500": 17.8738,
+    "1000": 8.93691,
+    "2000": 4.46845
+   },
+   "t_epi_1000_h": 5.85032,
+   "AW_in_D86_mm": 10.48,
+   "two_sigma_24h_mm": 2.98557
+  },
+  {
+   "name": "Site: Goiás rain-fed field",
+   "group": "COSMIC-SWAMP sites",
+   "retention_estimated": false,
+   "t_drf_h": {
+    "500": 21.9592,
+    "1000": 10.9796,
+    "2000": 5.48979
+   },
+   "t_epi_1000_h": 6.72873,
+   "AW_in_D86_mm": 12.7738,
+   "two_sigma_24h_mm": 3.97315
+  },
+  {
+   "name": "Oxisol (HYBRAS mean)",
+   "group": "Oxisols (Latossolos)",
+   "retention_estimated": false,
+   "t_drf_h": {
+    "500": 24.9036,
+    "1000": 12.4518,
+    "2000": 6.22591
+   },
+   "t_epi_1000_h": 7.81551,
+   "AW_in_D86_mm": 11.3011,
+   "two_sigma_24h_mm": 3.79143
+  },
+  {
+   "name": "LVAd-7, Minas Gerais",
+   "group": "Oxisols (Latossolos)",
+   "retention_estimated": true,
+   "t_drf_h": {
+    "500": 34.9753,
+    "1000": 17.4877,
+    "2000": 8.74383
+   },
+   "t_epi_1000_h": 11.1095,
+   "AW_in_D86_mm": 9.5208,
+   "two_sigma_24h_mm": 3.8341
+  },
+  {
+   "name": "LVdf-2, Minas Gerais",
+   "group": "Oxisols (Latossolos)",
+   "retention_estimated": true,
+   "t_drf_h": {
+    "500": 42.4196,
+    "1000": 21.2098,
+    "2000": 10.6049
+   },
+   "t_epi_1000_h": 12.75,
+   "AW_in_D86_mm": 9.85152,
+   "two_sigma_24h_mm": 4.36029
+  },
+  {
+   "name": "LVdf, São Paulo",
+   "group": "Oxisols (Latossolos)",
+   "retention_estimated": false,
+   "t_drf_h": {
+    "500": 45.6357,
+    "1000": 22.8178,
+    "2000": 11.4089
+   },
+   "t_epi_1000_h": 13.8765,
+   "AW_in_D86_mm": 10.6729,
+   "two_sigma_24h_mm": 4.84037
+  },
+  {
+   "name": "LVwf, São Paulo",
+   "group": "Oxisols (Latossolos)",
+   "retention_estimated": false,
+   "t_drf_h": {
+    "500": 50.6038,
+    "1000": 25.3019,
+    "2000": 12.651
+   },
+   "t_epi_1000_h": 15.5211,
+   "AW_in_D86_mm": 10.1538,
+   "two_sigma_24h_mm": 4.86207
+  },
+  {
+   "name": "LVAd-4, Minas Gerais",
+   "group": "Oxisols (Latossolos)",
+   "retention_estimated": true,
+   "t_drf_h": {
+    "500": 54.5792,
+    "1000": 27.2896,
+    "2000": 13.6448
+   },
+   "t_epi_1000_h": 17.8101,
+   "AW_in_D86_mm": 8.912,
+   "two_sigma_24h_mm": 4.47331
+  },
+  {
+   "name": "Average Oxisol (Bw, n = 96)",
+   "group": "Oxisols (Latossolos)",
+   "retention_estimated": false,
+   "t_drf_h": {
+    "500": 65.7347,
+    "1000": 32.8674,
+    "2000": 16.4337
+   },
+   "t_epi_1000_h": 20.7987,
+   "AW_in_D86_mm": 7.068,
+   "two_sigma_24h_mm": 3.94577
+  },
+  {
+   "name": "LVd-6, Minas Gerais",
+   "group": "Oxisols (Latossolos)",
+   "retention_estimated": true,
+   "t_drf_h": {
+    "500": 87.6858,
+    "1000": 43.8429,
+    "2000": 21.9215
+   },
+   "t_epi_1000_h": 29.5546,
+   "AW_in_D86_mm": 8.24587,
+   "two_sigma_24h_mm": 5.27772
+  },
+  {
+   "name": "LVd-1, Minas Gerais",
+   "group": "Oxisols (Latossolos)",
+   "retention_estimated": true,
+   "t_drf_h": {
+    "500": 89.4016,
+    "1000": 44.7008,
+    "2000": 22.3504
+   },
+   "t_epi_1000_h": 27.1082,
+   "AW_in_D86_mm": 7.96576,
+   "two_sigma_24h_mm": 5.15135
+  },
+  {
+   "name": "LVd-3, Minas Gerais",
+   "group": "Oxisols (Latossolos)",
+   "retention_estimated": true,
+   "t_drf_h": {
+    "500": 96.6809,
+    "1000": 48.3404,
+    "2000": 24.1702
+   },
+   "t_epi_1000_h": 30.0491,
+   "AW_in_D86_mm": 8.57596,
+   "two_sigma_24h_mm": 5.69051
+  }
+ ],
+ "omitted": {
+  "name": "LBd, Paraná",
+  "t_drf_1000_h": 855.863
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "a": [
+  {
+   "label": "Quartzipsamment (ρb 1.59, LW 0.006)",
+   "theta": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "D86": [
+    30.0,
+    23.4,
+    19.3,
+    16.5,
+    14.4,
+    12.8,
+    11.5
+   ]
+  },
+  {
+   "label": "Ultisol (1.50, 0.039)",
+   "theta": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4
+   ],
+   "D86": [
+    24.4,
+    20.1,
+    17.1,
+    14.9,
+    13.2,
+    11.8,
+    10.7,
+    9.76
+   ]
+  },
+  {
+   "label": "Average Oxisol (1.19, 0.118)",
+   "theta": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.5
+   ],
+   "D86": [
+    21.3,
+    18.1,
+    15.6,
+    13.8,
+    12.3,
+    11.0,
+    10.1,
+    9.25,
+    7.9
+   ]
+  },
+  {
+   "label": "LVAd-4 (1.10, 0.165)",
+   "theta": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.5
+   ],
+   "D86": [
+    18.7,
+    16.1,
+    14.1,
+    12.5,
+    11.2,
+    10.2,
+    9.35,
+    8.61,
+    7.46
+   ]
+  }
+ ],
+ "b": [
+  {
+   "soil": "Average Oxisol",
+   "top_layer_cm": 10.0,
+   "theta_top": 0.24,
+   "theta_bottom": 0.3,
+   "weight_top_pct": 76.1667
+  },
+  {
+   "soil": "Average Oxisol",
+   "top_layer_cm": 5.0,
+   "theta_top": 0.3,
+   "theta_bottom": 0.24,
+   "weight_top_pct": 58.3333
+  },
+  {
+   "soil": "Average Oxisol",
+   "top_layer_cm": 10.0,
+   "theta_top": 0.3,
+   "theta_bottom": 0.24,
+   "weight_top_pct": 81.0
+  },
+  {
+   "soil": "Average Oxisol",
+   "top_layer_cm": 20.0,
+   "theta_top": 0.3,
+   "theta_bottom": 0.24,
+   "weight_top_pct": 94.6667
+  },
+  {
+   "soil": "Quartzipsamment",
+   "top_layer_cm": 10.0,
+   "theta_top": 0.05,
+   "theta_bottom": 0.1,
+   "weight_top_pct": 46.04
+  },
+  {
+   "soil": "Quartzipsamment",
+   "top_layer_cm": 5.0,
+   "theta_top": 0.1,
+   "theta_bottom": 0.05,
+   "weight_top_pct": 34.66
+  },
+  {
+   "soil": "Quartzipsamment",
+   "top_layer_cm": 10.0,
+   "theta_top": 0.1,
+   "theta_bottom": 0.05,
+   "weight_top_pct": 60.62
+  },
+  {
+   "soil": "Quartzipsamment",
+   "top_layer_cm": 20.0,
+   "theta_top": 0.1,
+   "theta_bottom": 0.05,
+   "weight_top_pct": 85.94
+  }
+ ]
+}

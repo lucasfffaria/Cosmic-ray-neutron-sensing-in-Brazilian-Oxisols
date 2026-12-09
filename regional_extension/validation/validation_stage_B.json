@@ -1,0 +1,201 @@
+{
+ "tests": [
+  {
+   "code": "B1",
+   "name": "mcnp6 ix",
+   "status": "passed",
+   "critical": true,
+   "detail": "11 structural variants accepted by MCNP (VF_ANG_R2_BA_G5, VF_G1_R1_NYC, VR_S1_LAT_MEDIO_BR_t025, VS8_base_t010, VS8_fonte0200m_t010, VS8_mu3_t010, VS8_semSab_t010, M_R1_NYC_F4_LVd_MG_t010, EG_G1_F4_LVd_MG_t010, ESP_R0_SITIO_GO_PUB_t015, ES_R2_BA_SITIO_BA_PIVO_t008)",
+   "data": {
+    "representatives": [
+     "VF_ANG_R2_BA_G5",
+     "VF_G1_R1_NYC",
+     "VR_S1_LAT_MEDIO_BR_t025",
+     "VS8_base_t010",
+     "VS8_fonte0200m_t010",
+     "VS8_mu3_t010",
+     "VS8_semSab_t010",
+     "M_R1_NYC_F4_LVd_MG_t010",
+     "EG_G1_F4_LVd_MG_t010",
+     "ESP_R0_SITIO_GO_PUB_t015",
+     "ES_R2_BA_SITIO_BA_PIVO_t008"
+    ],
+    "failures": {},
+    "keys_with_failure": []
+   }
+  },
+  {
+   "code": "B2",
+   "name": "source sampling and normalisation",
+   "status": "passed",
+   "critical": true,
+   "detail": "VF_ANG_R2_BA_G5: total=1.000000, chi2_E=21.1/19 (p=0.33), chi2_mu=36.3/19 (p=0.0097); VF_G1_R1_NYC: total=1.000000, chi2_E=72.1/79 (p=0.695), chi2_mu=31.9/19 (p=0.0322); VF_R1_NYC: total=1.000000, chi2_E=106.2/99 (p=0.293), chi2_mu=31.9/19 (p=0.0322); VF_R2_BA: total=1.000000, chi2_E=95.9/99 (p=0.569), chi2_mu=31.9/19 (p=0.0322); VF_R3_GO: total=1.000000, chi2_E=92.3/99 (p=0.671), chi2_mu=31.9/19 (p=0.0322)",
+   "data": {
+    "VF_ANG_R2_BA_G5": {
+     "total": 1.0,
+     "chi2_E": 21.126518892797474,
+     "dof_E": 19,
+     "p_E": 0.32985236612974916,
+     "chi2_mu": 36.29983271951328,
+     "dof_mu": 19,
+     "p_mu": 0.009695235854682417,
+     "nps": 1000000.0
+    },
+    "VF_G1_R1_NYC": {
+     "total": 1.0000000000000002,
+     "chi2_E": 72.1114280335812,
+     "dof_E": 79,
+     "p_E": 0.695447959230586,
+     "chi2_mu": 31.883226881447648,
+     "dof_mu": 19,
+     "p_mu": 0.0322139926392087,
+     "nps": 1000000.0
+    },
+    "VF_R1_NYC": {
+     "total": 0.9999999999999997,
+     "chi2_E": 106.17525773600279,
+     "dof_E": 99,
+     "p_E": 0.292800597014579,
+     "chi2_mu": 31.88322688144854,
+     "dof_mu": 19,
+     "p_mu": 0.03221399263920131,
+     "nps": 1000000.0
+    },
+    "VF_R2_BA": {
+     "total": 1.0000000000000002,
+     "chi2_E": 95.93363147765639,
+     "dof_E": 99,
+     "p_E": 0.5685504003618774,
+     "chi2_mu": 31.883226881448124,
+     "dof_mu": 19,
+     "p_mu": 0.032213992639204624,
+     "nps": 1000000.0
+    },
+    "VF_R3_GO": {
+     "total": 1.0,
+     "chi2_E": 92.26508368631018,
+     "dof_E": 99,
+     "p_E": 0.6708497972572707,
+     "chi2_mu": 31.883226881447168,
+     "dof_mu": 19,
+     "p_mu": 0.032213992639212714,
+     "nps": 1000000.0
+    }
+   }
+  },
+  {
+   "code": "B3",
+   "name": "independent replica of S1_LAT_MEDIO_BR_t025",
+   "status": "passed",
+   "critical": true,
+   "detail": "N_epi -0.31% (z=-1.44); N_thl -0.58% (z=-2.44); N_drf -0.27% (z=-2.91); N_thermal -0.04% (z=-0.17); N_fast -0.37% (z=-2.20); k=error^2*NPS: replica/original = 0.99",
+   "data": {
+    "N_epi": {
+     "original": 4.31416e-09,
+     "error_original": 0.001,
+     "replica": 4.30081e-09,
+     "error_replica": 0.0019,
+     "z": -1.4447339043186267
+    },
+    "N_thl": {
+     "original": 3.05036e-09,
+     "error_original": 0.0011,
+     "replica": 3.03276e-09,
+     "error_replica": 0.0021,
+     "z": -2.444910342201482
+    },
+    "N_drf": {
+     "original": 1.9183387434149376e-07,
+     "error_original": 0.0004330164422822565,
+     "replica": 1.9131943614296867e-07,
+     "error_replica": 0.0008152754118107622,
+     "z": -2.9110657562110824
+    },
+    "N_thermal": {
+     "original": 2.92289e-09,
+     "error_original": 0.001,
+     "replica": 2.92181e-09,
+     "error_replica": 0.0019,
+     "z": -0.17214186185204328
+    },
+    "N_fast": {
+     "original": 6.07835e-09,
+     "error_original": 0.0008,
+     "replica": 6.05566e-09,
+     "error_replica": 0.0015,
+     "z": -2.2022334426023944
+    },
+    "variance_coefficient": {
+     "k_original": 18.594208,
+     "k_replica": 18.459402880000003,
+     "ratio": 0.9927501553171829
+    }
+   }
+  },
+  {
+   "code": "B4",
+   "name": "S8 trends (Table S5)",
+   "status": "passed",
+   "critical": true,
+   "detail": "change of N(0.10)/N(0.40) relative to the base: fonte0200m/N_epi: -0.11% (orig. -0.68%, z=+0.94); fonte1000m/N_epi: +2.53% (orig. +1.87%, z=+1.04); mu3/N_epi: +0.35% (orig. +0.52%, z=-0.29); semSab/N_epi: -0.78% (orig. -0.15%, z=-1.01); fonte0200m/N_drf: -0.24% (orig. -0.76%, z=+1.95); fonte1000m/N_drf: +1.77% (orig. +1.34%, z=+1.61); mu3/N_drf: +0.62% (orig. +0.48%, z=+0.55); semSab/N_drf: -0.78% (orig. -0.41%, z=-1.37)",
+   "data": {
+    "fonte0200m_N_epi": {
+     "delta_replica": -0.001076819394590367,
+     "sigma_replica": 0.0056982416871550765,
+     "delta_original": -0.006809730850809381,
+     "sigma_original": 0.0020880629649122837,
+     "z": 0.9446579407068489
+    },
+    "fonte1000m_N_epi": {
+     "delta_replica": 0.025256572053723225,
+     "sigma_replica": 0.005690866673662054,
+     "delta_original": 0.018729464268862683,
+     "sigma_original": 0.002597260708689427,
+     "z": 1.0434130848586605
+    },
+    "mu3_N_epi": {
+     "delta_replica": 0.003481152391803688,
+     "sigma_replica": 0.005569998382312511,
+     "delta_original": 0.005248530628338743,
+     "sigma_original": 0.0025628909368421867,
+     "z": -0.28825332406202386
+    },
+    "semSab_N_epi": {
+     "delta_replica": -0.007798974113221502,
+     "sigma_replica": 0.005710976718065466,
+     "delta_original": -0.0015149751169992731,
+     "sigma_original": 0.0024294189185688807,
+     "z": -1.0125302621651662
+    },
+    "fonte0200m_N_drf": {
+     "delta_replica": -0.0023575718835842085,
+     "sigma_replica": 0.0025340929027008957,
+     "delta_original": -0.0076118973378335175,
+     "sigma_original": 0.0009352031790091304,
+     "z": 1.9452152126641276
+    },
+    "fonte1000m_N_drf": {
+     "delta_replica": 0.017682962532801882,
+     "sigma_replica": 0.002434836858791647,
+     "delta_original": 0.013402246974390852,
+     "sigma_original": 0.0010840107378396505,
+     "z": 1.6061269851175763
+    },
+    "mu3_N_drf": {
+     "delta_replica": 0.00623576044907348,
+     "sigma_replica": 0.002467280110138201,
+     "delta_original": 0.004759410178659884,
+     "sigma_original": 0.0010992016475202657,
+     "z": 0.5465821765736516
+    },
+    "semSab_N_drf": {
+     "delta_replica": -0.007758559522997421,
+     "sigma_replica": 0.002483497977958496,
+     "delta_original": -0.004057946566658699,
+     "sigma_original": 0.0010762214540270944,
+     "z": -1.3672242994971913
+    }
+   }
+  }
+ ]
+}

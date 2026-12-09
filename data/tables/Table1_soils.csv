@@ -1,0 +1,20 @@
+id,soil,sibcs,source,clay,rho_bd,LW,H_dry,Fe,OC,FC,PWP,ret_est
+LAT_MEDIO_BR,Average Oxisol (96 Bw horizons),Latossolos (mean),Ottoni et al. (2024),600,1.19,0.11802399713588499,0.013893053020723304,94.42032844630918,4.9,0.3,0.24,False
+FERRALSOL_HYBRAS,"Oxisol, HYBRAS mean (n = 355)",Latossolos (mean),Ottoni et al. (2018),502,1.29,0.08628401314783005,0.011306250056921738,68.46023828902875,11.8,0.34,0.243,False
+P1_LAdx_BA,"LAdx, Cruz das Almas, BA",Latossolo Amarelo Distrocoeso,Pessoa (2020),295.03,1.68,0.03763019197019461,0.004532777377421975,40.80990203170692,2.3,0.205,0.155,False
+P2_LVdf_SP,"LVdf, Miguelópolis, SP",Latossolo Vermelho Distroférrico,Pessoa (2020),674.74,1.03,0.13855528257144298,0.016863425613738124,161.40709953188883,9.71,0.362,0.265,False
+P3_LVwf_SP,"LVwf, Luís Antônio, SP",Latossolo Vermelho Acriférrico,Pessoa (2020),727.49,0.98,0.12990941936821074,0.015530829853555993,156.66495896941345,7.1,0.364,0.274,False
+P4_LBd_PR,"LBd, Ponta Grossa, PR",Latossolo Bruno Distrófico,Pessoa (2020),768.65,0.89,0.13333292570243893,0.017293079093973183,96.40671180876198,16.96,0.397,0.377,False
+F1_LEd_MG,"LVd-1, Sacramento, MG",Latossolo Vermelho Distrófico,Ferreira et al. (1999),640,1.1,0.1984993477238066,0.02333239003884451,103.51575269120217,8.0,0.339,0.259,True
+F2_LRd_MG,"LVdf-2, Patos de Minas, MG",Latossolo Vermelho Distroférrico,Ferreira et al. (1999),540,1.0,0.14236531776096195,0.017050613496790955,211.92752071239374,8.0,0.304,0.224,True
+F3_LEd_MG,"LVd-3, Rio Paranaíba, MG",Latossolo Vermelho Distrófico,Ferreira et al. (1999),590,1.0,0.20490223169052013,0.0240489159382003,121.00152172687827,8.0,0.322,0.241,True
+F4_LVd_MG,"LVAd-4, São Gotardo, MG",Latossolo Vermelho-Amarelo Distrófico,Ferreira et al. (1999),510,1.1,0.16514253760520206,0.019599538015580186,32.17381502564392,8.0,0.293,0.213,True
+F5_LAa_ES,"LAd-5, Marataízes, ES",Latossolo Amarelo Distrófico,Ferreira et al. (1999),500,1.4,0.06050303167501624,0.007609928005038855,30.07552274136279,6.0,0.29,0.21,True
+F6_LEd_MG,"LVd-6, Lavras, MG",Latossolo Vermelho Distrófico,Ferreira et al. (1999),780,1.0,0.14950808035785462,0.017849936804886186,92.32486050836951,8.0,0.388,0.308,True
+F7_LUd_MG,"LVAd-7, Viçosa, MG",Latossolo Vermelho-Amarelo Distrófico,Ferreira et al. (1999),630,1.2,0.09329198174465589,0.011558976227355864,93.72372203122359,8.0,0.335,0.255,True
+ARGISSOLO_HYBRAS,"Ultisol, HYBRAS mean (n = 209)",Argissolos (mean),Ottoni et al. (2018),300,1.5,0.03929423821023444,0.005977841432422452,32.14302632222866,11.3,0.272,0.175,False
+NEOSSOLO_QUARTZ,"Quartzipsamment, HYBRAS sand class",Neossolo Quartzarênico,Ottoni et al. (2018),44,1.59,0.0058888691878745325,0.0020856963777106203,11.14068416229813,10.2,0.1,0.05,False
+SITIO_BA_PIVO,Site: Bahia centre pivot (assumed profile),"Latossolo Vermelho-Amarelo, medium texture",assumed,180,1.45,0.03471397805465493,0.004723958973751128,22.94698770700018,6.0,0.17,0.08,False
+SITIO_GO_ARROZ,Site: Goiás rainfed rice (assumed profile),Latossolo Vermelho Distroférrico,assumed,550,1.15,0.10986780907822491,0.014393025589040077,132.88619597845502,15.0,0.33,0.22,False
+REF_SILICA,Reference quartz matrix,SiO2,Desilets et al. (2010),,1.4,0.0,0.0,0.0,0.0,,,
+REF_KOHLI,UTS reference soil,75% SiO2 + 25% Al2O3 (vol.),Köhli et al. (2021),,1.43,0.0,0.0,0.0,0.0,,,

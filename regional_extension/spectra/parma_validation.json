@@ -1,0 +1,144 @@
+{
+ "parma_samples": {
+  "tokyo_smin_neutrons": {
+   "conditions": 39,
+   "values": 5460,
+   "max_rel_diff": 0.0
+  },
+  "ang_energydep_neutrons": {
+   "max_diff_below_70MeV": 9.927134830409077e-06,
+   "max_diff_downward_hemisphere": 0.010507810371339186,
+   "max_diff_J_down": 0.004524629568038057,
+   "note": "sample output of the Fortran version; differences only above 70 MeV, mostly in upward directions (very low flux)"
+  },
+  "status": "run"
+ },
+ "pico_dos_dias": {
+  "source": "Pazianotto et al. (2017), Tables 8 and 9",
+  "summary_above_0.1MeV": {
+   "2009_evaporation": {
+    "z_min": -1.27,
+    "z_max": -0.2,
+    "ratio_EXPACS_min": 0.912,
+    "ratio_EXPACS_max": 1.219
+   },
+   "2009_cascade": {
+    "z_min": 1.94,
+    "z_max": 2.07,
+    "ratio_EXPACS_min": 1.092,
+    "ratio_EXPACS_max": 1.115
+   },
+   "2015_evaporation": {
+    "z_min": 0.06,
+    "z_max": 1.49,
+    "ratio_EXPACS_min": 0.953,
+    "ratio_EXPACS_max": 1.274
+   },
+   "2015_cascade": {
+    "z_min": 0.89,
+    "z_max": 1.0,
+    "ratio_EXPACS_min": 1.165,
+    "ratio_EXPACS_max": 1.189
+   }
+  },
+  "table": "spectra/parma_validation_PDO.csv"
+ },
+ "federico_2010": {
+  "source": "Federico et al. (2010), Radiat. Meas. 45: 1526-1528, Tables 1 and 2",
+  "W_used": "mean of 2009 (dates of the measurements not published)",
+  "PARMA_over_measured_total": {
+   "Ilhabela-SP": [
+    0.271,
+    0.323
+   ],
+   "Sao Jose dos Campos-SP": [
+    0.399,
+    0.476
+   ],
+   "Itajuba-MG": [
+    0.783,
+    0.937
+   ],
+   "Itatiaia-RJ": [
+    0.838,
+    1.006
+   ]
+  },
+  "altitude_ratios_ref_2400m": [
+   {
+    "location": "Ilhabela-SP",
+    "altitude_m": 20.0,
+    "Bonner_total": 0.46165884194053214,
+    "long_counter": 0.29050632911392404,
+    "sigma_long_counter": 0.08106620579786583,
+    "EXPACS_total_g015": 0.16580310880829016,
+    "PARMA_total_g015": 0.1489114699714438,
+    "PARMA_above_0.1MeV_g015": 0.14862615583946548,
+    "z_long_counter_vs_PARMA_above_0.1MeV": 1.75017656097325
+   },
+   {
+    "location": "Sao Jose dos Campos-SP",
+    "altitude_m": 680.0,
+    "Bonner_total": 0.5524256651017214,
+    "long_counter": 0.3170886075949367,
+    "sigma_long_counter": 0.04544368567826903,
+    "EXPACS_total_g015": 0.28497409326424866,
+    "PARMA_total_g015": 0.26222225897253043,
+    "PARMA_above_0.1MeV_g015": 0.2627546935415157,
+    "z_long_counter_vs_PARMA_above_0.1MeV": 1.195631763631426
+   },
+   {
+    "location": "Itajuba-MG",
+    "altitude_m": 1840.0,
+    "Bonner_total": 0.7073552425665102,
+    "long_counter": 0.7316455696202531,
+    "sigma_long_counter": 0.10786409668104667,
+    "EXPACS_total_g015": 0.6822107081174439,
+    "PARMA_total_g015": 0.6599067364311358,
+    "PARMA_above_0.1MeV_g015": 0.6601389503889402,
+    "z_long_counter_vs_PARMA_above_0.1MeV": 0.6629325366971495
+   },
+   {
+    "location": "Itatiaia-RJ",
+    "altitude_m": 2400.0,
+    "Bonner_total": 1.0,
+    "long_counter": 1.0,
+    "sigma_long_counter": 0.0,
+    "EXPACS_total_g015": 1.0,
+    "PARMA_total_g015": 1.0,
+    "PARMA_above_0.1MeV_g015": 1.0,
+    "z_long_counter_vs_PARMA_above_0.1MeV": null
+   }
+  ],
+  "gain_20m_to_680m": {
+   "long_counter": 1.091503267973856,
+   "sigma": 0.26654404843041885,
+   "PARMA_above_0.1MeV_g015": 1.7678899925617608,
+   "z": -2.537617060185364,
+   "Bonner_total": 1.1966101694915252,
+   "EXPACS_total_g015": 1.71875
+  },
+  "note": "The authors attribute the excess measured at low altitude (Bonner spheres) to thermal neutrons of the local environment and note that the long counter largely agrees with EXPACS.",
+  "table": "spectra/parma_validation_Federico2010.csv"
+ },
+ "gordon_jedec_above_10MeV": {
+  "JEDEC_n_cm2_h": 12.739585470831457,
+  "PARMA_NYC_nov2002_g015_n_cm2_h": 11.466094070977475,
+  "ratio": 0.9000366689505112,
+  "note": "Gordon et al. (2004): reference at mean solar modulation; PARMA computed for November 2002 (W = 104)"
+ },
+ "Rc_PARMA_vs_OTSO": {
+  "NYC": {
+   "OTSO": 2.15,
+   "PARMA_database": 2.343
+  },
+  "BA": {
+   "OTSO": 11.39,
+   "PARMA_database": 11.817
+  },
+  "GO": {
+   "OTSO": 10.83,
+   "PARMA_database": 11.315
+  }
+ }
+}

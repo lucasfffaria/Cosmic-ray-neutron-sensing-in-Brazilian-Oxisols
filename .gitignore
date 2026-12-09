@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# temporary files of editors, of Word and of the operating system
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,46 @@
+{
+ "id": "T0_REF_SILICA_t000",
+ "model": "gamma",
+ "soil": "REF_SILICA",
+ "theta": 0.0,
+ "rho_bd": 1.4,
+ "rho_total": 1.4,
+ "mass_fractions": {
+  "Si": 0.46743671254764246,
+  "O": 0.5325632874523576,
+  "H": 0.0
+ },
+ "energy_mev": 0.662,
+ "thickness_cm": 10.0,
+ "total_distance_cm": 70.0,
+ "warnings": [],
+ "tallies": {
+  "detector": {
+   "num": 5,
+   "e": [
+    0.331,
+    0.65869,
+    0.66531
+   ]
+  }
+ },
+ "control": {
+  "tally": 5,
+  "description": "flux at the detector"
+ },
+ "case": {
+  "id": "T0_REF_SILICA_t000",
+  "model": "gamma",
+  "study": "T0",
+  "priority": 0,
+  "title": "photon test REF_SILICA theta=0.00",
+  "soil": "REF_SILICA",
+  "theta": 0.0,
+  "pilot_class": null,
+  "fixed_nps": 200000,
+  "seed": 19073486328125
+ },
+ "study": "T0",
+ "priority": 0,
+ "title": "photon test REF_SILICA theta=0.00"
+}

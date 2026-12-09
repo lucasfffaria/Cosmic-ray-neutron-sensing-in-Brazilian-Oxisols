@@ -1,0 +1,504 @@
+          Code Name & Version = mcnp6, 6.3.0, production
+  
+     _/      _/        _/_/_/       _/      _/       _/_/_/         _/_/_/ 
+    _/_/  _/_/      _/             _/_/    _/       _/    _/     _/        
+   _/  _/  _/      _/             _/  _/  _/       _/_/_/       _/_/_/     
+  _/      _/      _/             _/    _/_/       _/           _/    _/    
+ _/      _/        _/_/_/       _/      _/       _/             _/_/       
+  
+  +------------------------------------------------------------------------------------------------------------------+
+  | Copyright (c) 2018. Triad National Security, LLC. All rights reserved.                                           |
+  |   This program was produced under U.S. Government contract 89233218CNA000001 for Los Alamos National Laboratory  |
+  | (LANL), which is operated by Triad National Security, LLC for the U.S. Department of Energy/National Nuclear     |
+  | Security Administration.                                                                                         |
+  |   For a period of five years from February 14, 2018, the U.S. Government is granted for itself and others acting |
+  | on its behalf a nonexclusive, paid-up, irrevocable, worldwide license in this data to reproduce, prepare         |
+  | derivative works, and perform publicly and display publicly, by or on behalf of the U.S. Government.             |
+  |   Subsequent to the specified period or any extension granted, the U.S. Government is granted for itself and     |
+  | others acting on its behalf a nonexclusive, paid-up, irrevocable worldwide license in this material to           |
+  | reproduce, prepare derivative works, distribute copies to the public, perform publicly and display publicly, and |
+  | to permit others to do so. The specific term of the license can be identified by inquiry made to the Contractor  |
+  | or DOE/NNSA.                                                                                                     |
+  |   User is subject to applicable United States and foreign laws, regulations, rules and decrees with respect to   |
+  | any transfer of the Intellectual Property and related technical data to foreign countries, including the U.S.    |
+  | Foreign Corrupt Practices Act, the Arms Control Act, the Export Administration Act, the U.S. Anti-Boycott Laws,  |
+  | and any regulations promulgated thereunder, including the International Traffic in Arms Regulations (ITAR), the  |
+  | U.S. Export Administration Regulations (EAR) and explicitly Title 10, Part 810 of the United States Code of      |
+  | Federal Regulations. FAILURE TO CONFORM TO SUCH LAWS, REGULATIONS, RULES, AND DECREES MAY RESULT IN CRIMINAL     |
+  | LIABILITY UNDER U.S. LAW.                                                                                        |
+  |   NO EXPRESS OR IMPLIED LICENSES TO ANY PARTY'S PATENT RIGHTS ARE GRANTED BY THIS NOTICE. THIS SOFTWARE IS       |
+  | PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT |
+  | NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.   |
+  | NEITHER THE UNITED STATES NOR THE UNITED STATES DEPARTMENT OF ENERGY/NATIONAL NUCLEAR SECURITY ADMINSTRATION,    |
+  | NOR TRIAD NATIONAL SECURITY, LLC, NOR ANY OF THEIR EMPLOYEES, MAKES ANY WARRANTY, EXPRESS OR IMPLIED, OR ASSUMES |
+  | ANY LEGAL LIABILITY OR RESPONSIBILITY FOR THE ACCURACY, COMPLETENESS, OR USEFULNESS OF ANY INFORMATION,          |
+  | APPARATUS, PRODUCT, OR PROCESS DISCLOSED, OR REPRESENTS THAT ITS USE WOULD NOT INFRINGE PRIVATELY OWNED RIGHTS.  |
+  +------------------------------------------------------------------------------------------------------------------+
+  
+1mcnp6 version 6.3.0 ld=01/26/23                     10/10/26 04:22:38 
+ *************************************************************************                 probid =  10/10/26 04:22:38 
+Source version = release/6.3-55762725c4
+ i=entrada.i
+
+ 
+  comment.  Physics models disabled.
+         1-       DETECTOR C1_E4.361e-01 | BF3 E=0.4361 MeV
+         2-       c Detector no vacuo, dentro da esfera-fonte
+         3-       10 1 -0.001839594 -1 3 -4 IMP:N=1 $ gas
+         4-       11 2 -2.699 -2 5 -6 (1:-3:4) IMP:N=1 $ parede Al
+         5-       12 3 -0.95 -7 (2:-5:6) IMP:N=1 $ HDPE
+         6-       14 0 -9 7 IMP:N=1 $ vacuo
+         7-       99 0 9 IMP:N=0 $ fora
+         8-       
+         9-       c Tubo (eixo y), parede de Al, moderador HDPE, esfera-fonte
+        10-       1 cy 2.54
+        11-       2 cy 2.62
+        12-       3 py -15
+        13-       4 py 15
+        14-       5 py -15.08
+        15-       6 py 15.08
+        16-       7 rpp -5.12 5.12 -17.58 17.58 -5.12 5.12
+        17-       9 so 24.01276
+        18-       
+        19-       c gas BF3 0.66 atm
+        20-       m1  5010.00c  2.4000000e-01  5011.00c  1.0000000e-02
+        21-            9019.00c  7.5000000e-01
+        22-       c aluminio
+        23-       m2  13027.00c  1.0000000e+00
+        24-       c polietileno de alta densidade
+        25-       m3  1001.00c  6.6659000e-01  1002.00c  7.6666667e-05
+        26-            6012.00c  3.2976667e-01  6013.00c  3.5666667e-03
+        27-       mt3 poly.20t
+        28-       c absorvedor puro (so para o FM)
+        29-       m5  5010.00c  1.0000000e+00
+  warning.  material         5 is used only for a perturbation or tally.
+        30-       mode n
+        31-       nps 6734001
+        32-       ctme 7
+        33-       rand gen=2 seed=19073486328125 stride=152917
+        34-       prdmp 2j 1 2
+        35-       c Campo isotropico: fonte na esfera 9, cosseno para dentro
+        36-       sdef sur=9 nrm=-1 dir=d1 erg=0.4361 par=n
+        37-       si1 0 1
+        38-       sp1 -21 1
+        39-       fc4 absorcoes no gas por cm3 (N_abs x sigma_a)
+        40-       f4:n 10
+        41-       sd4 608.049
+        42-       fm4 1.586202e-05 5 -2
+        43-       fc14 fluxo no gas
+        44-       f14:n 10
+        45-       sd14 608.049
+        46-       c Gerado automaticamente por CRNS_Latossolos (pipeline.py)
+        47-       
+
+ ***************************************************
+ * Random Number Generator  =                    2 *
+ * Random Number Seed       =       19073486328125 *
+ * Random Number Multiplier =  9219741426499971445 *
+ * Random Number Adder      =                    1 *
+ * Random Number Bits Used  =                   63 *
+ * Random Number Stride     =               152917 *
+ ***************************************************
+
+ 
+  comment.  total nubar used if fissionable isotopes are present.
+1cells                                                                                                  print table 60
+
+                               atom        gram                                            neutron                                     
+              cell      mat   density     density     volume       mass            pieces importance                                   
+
+        1       10        1  6.60906E-05 1.83959E-03 6.08049E+02 1.11856E+00           1  1.0000E+00                                   
+        2       11        2  6.02393E-02 2.69900E+00 4.23559E+01 1.14319E+02           1  1.0000E+00                                   
+        3       12        3s 1.22359E-01 9.50000E-01 0.00000E+00 0.00000E+00           0  1.0000E+00                                   
+        4       14        0  0.00000E+00 0.00000E+00 0.00000E+00 0.00000E+00           0  1.0000E+00                                   
+        5       99        0  0.00000E+00 0.00000E+00 0.00000E+00 0.00000E+00           0  0.0000E+00                                   
+
+ total                                               6.50405E+02 1.15437E+02
+
+    minimum source weight = 1.0000E+00    maximum source weight = 1.0000E+00
+
+          1 warning message so far.
+1cross-section tables                                                                                   print table 100
+     XSDIR used: C:\mcnp6\MCNP_DATA/xsdir_mcnp6.3
+
+     table    length
+
+                        tables from file Lib80x/H/1001.800nc                                             
+
+   1001.00c    4659  H1 Lib80x (jlconlin)  Reference LA-UR-18-24034 by Conlin, J.L, et al.        mat 125      05/02/18
+                     Energy range:   1.00000E-11  to  2.00000E+01 MeV.
+                     particle-production data for deuterons being expunged from   1001.00c          
+
+                        tables from file Lib80x/H/1002.800nc                                             
+
+   1002.00c   39228  H2 Lib80x (jlconlin)  Reference LA-UR-18-24034 by Conlin, J.L, et al.        mat 128      05/01/18
+                     Energy range:   1.00000E-11  to  1.50000E+02 MeV.
+                     particle-production data for protons   being expunged from   1002.00c          
+                     particle-production data for tritons   being expunged from   1002.00c          
+
+                        tables from file Lib80x/B/5010.800nc                                             
+
+   5010.00c   53080  B10 Lib80x (jlconlin)  Reference LA-UR-18-24034 by Conlin, J.L., et al    .  mat 525      05/07/18
+                     Energy range:   1.00000E-11  to  2.00000E+01 MeV.
+                     particle-production data for tritons   being expunged from   5010.00c          
+                     particle-production data for alphas    being expunged from   5010.00c          
+
+                        tables from file Lib80x/B/5011.800nc                                             
+
+   5011.00c  106737  B11 Lib80x (jlconlin)  Reference LA-UR-18-24034 by Conlin, J.L., et al    .  mat 528      05/02/18
+                     Energy range:   1.00000E-11  to  2.00000E+01 MeV.
+                     particle-production data for protons   being expunged from   5011.00c          
+                     particle-production data for alphas    being expunged from   5011.00c          
+
+                        tables from file Lib80x/C/6012.800nc                                             
+
+   6012.00c  172810  C12 Lib80x (jlconlin)  Reference LA-UR-18-24034 by Conlin, J.L., et al    .  mat 625      05/02/18
+                     Energy range:   1.00000E-11  to  1.50000E+02 MeV.
+                     particle-production data for protons   being expunged from   6012.00c          
+                     particle-production data for deuterons being expunged from   6012.00c          
+                     particle-production data for alphas    being expunged from   6012.00c          
+
+                        tables from file Lib80x/C/6013.800nc                                             
+
+   6013.00c  202872  C13 Lib80x (jlconlin)  Reference LA-UR-18-24034 by Conlin, J.L., et al    .  mat 628      05/02/18
+                     Energy range:   1.00000E-11  to  2.00000E+01 MeV.
+
+                        tables from file Lib80x/F/9019.800nc                                             
+
+   9019.00c  132925  F19 Lib80x (jlconlin)  Reference LA-UR-18-24034 by Conlin, J.L., et al    .  mat 925      05/02/18
+                     Energy range:   1.00000E-11  to  2.00000E+01 MeV.
+                     particle-production data for protons   being expunged from   9019.00c          
+                     particle-production data for alphas    being expunged from   9019.00c          
+
+                        tables from file Lib80x/Al/13027.800nc                                           
+
+  13027.00c  106277  Al27 Lib80x (jlconlin)  Reference LA-UR-18-24034 by Conlin, J.L., et a    l. mat1325      05/02/18
+                     Energy range:   1.00000E-11  to  1.50000E+02 MeV.
+                     particle-production data for protons   being expunged from  13027.00c          
+                     particle-production data for deuterons being expunged from  13027.00c          
+                     particle-production data for tritons   being expunged from  13027.00c          
+                     particle-production data for alphas    being expunged from  13027.00c          
+
+                        tables from file ENDF71SaB/poly.20t                                              
+
+   poly.20t  969610  H in polyethylene at 293.6K from ENDF/B-VII                             1001     0     0  01/19/12
+                     Energy range:   0.00000E+00  to  9.15000E-06 MeV.
+
+  total     1788198
+
+1particles and energy limits                                                                            print table 101
+
+                         particle      maximum       smallest      largest       always        always
+                         cutoff        particle      table         table         use table     use model
+   particle type         energy        energy        maximum       maximum       below         above
+
+    1  n    neutron     0.0000E+00    1.0000E+36    2.0000E+01    1.5000E+02    1.0000E+36    1.0000E+36
+ 
+  comment.  setting up hash-based fast table search for xsec tables
+
+ ------------------------------------------------------------------------------------------
+ =====> Set up arrays for hash-based fast table search for xsec data
+
+    number of hash bins   =     8192
+    min hash table energy =  1.00000E-11
+    max hash table energy =  1.50000E+02
+
+           nuclide      ne      emin        emax     ave_bins  min_bins  max_bins
+            1001.00c     631 1.00000E-11 2.00000E+01       0.1       0.0       1.0
+            1002.00c     542 1.00000E-11 1.50000E+02       0.1       0.0       2.0
+            5010.00c     941 1.00000E-11 2.00000E+01       0.1       0.0       6.0
+            5011.00c    3489 1.00000E-11 2.00000E+01       0.4       0.0      44.0
+            6012.00c    1540 1.00000E-11 1.50000E+02       0.2       0.0      19.0
+            6013.00c    1108 1.00000E-11 2.00000E+01       0.1       0.0      18.0
+            9019.00c    2322 1.00000E-11 2.00000E+01       0.3       0.0      18.0
+           13027.00c    5563 1.00000E-11 1.50000E+02       0.7       0.0      88.0
+            poly.20t     116 1.78000E-11 9.15000E-06       0.0       0.0       1.0
+
+ ------------------------------------------------------------------------------------------
+
+
+ ***********************************************************************************************************************
+
+ dump no.    1 on file runtpe.h5     nps =           0     coll =              0     ctm =        0.00   nrn =          
+       0
+
+          1 warning message so far.
+1problem summary                                                                                                           
+
+      run terminated when     6734001  particle histories were done.
++                                                                                                    10/10/26 04:23:51 
+
+ =====>     336.14 M histories/hr    (based on wall-clock time in mcrun)
+
+
+      DETECTOR C1_E4.361e-01 | BF3 E=0.4361 MeV     probid =  10/10/26 04:22:38 
+
+ neutron creation    tracks      weight        energy            neutron loss        tracks      weight        energy
+                                 (per source particle)                                           (per source particle)
+
+ source             6734001    1.0000E+00    4.3610E-01          escape             6638539    9.7321E-01    3.5884E-01
+ nucl. interaction        0    0.            0.                  energy cutoff            0    0.            0.        
+ particle decay           0    0.            0.                  time cutoff              0    0.            0.        
+ weight window            0    0.            0.                  weight window            0    0.            0.        
+ cell importance          0    0.            0.                  cell importance          0    0.            0.        
+ weight cutoff            0    3.8245E-04    2.8682E-09          weight cutoff        95462    3.8003E-04    3.2323E-09
+ e or t importance        0    0.            0.                  e or t importance        0    0.            0.        
+ dxtran                   0    0.            0.                  dxtran                   0    0.            0.        
+ forced collisions        0    0.            0.                  forced collisions        0    0.            0.        
+ exp. transform           0    0.            0.                  exp. transform           0    0.            0.        
+ upscattering             0    0.            1.7656E-08          downscattering           0    0.            7.7259E-02
+ photonuclear             0    0.            0.                  capture                  0    2.6796E-02    1.9781E-06
+ (n,xn)                   0    0.            0.                  loss to (n,xn)           0    0.            0.        
+ prompt fission           0    0.            0.                  loss to fission          0    0.            0.        
+ delayed fission          0    0.            0.                  nucl. interaction        0    0.            0.        
+ prompt photofis          0    0.            0.                  particle decay           0    0.            0.        
+ tabular boundary         0    0.            0.                  tabular boundary         0    0.            0.        
+ tabular sampling         0    0.            0.                  elastic scatter          0    0.            0.        
+     total          6734001    1.0004E+00    4.3610E-01              total          6734001    1.0004E+00    4.3610E-01
+
+   number of neutrons banked                       0        average time of (shakes)              cutoffs
+   neutron tracks per source particle     1.0000E+00          escape            4.2795E+02          tco   1.0000E+33
+   neutron collisions per source particle 6.1323E+00          capture           6.8948E+03          eco   0.0000E+00
+   total neutron collisions                 41294833          capture or escape 6.0123E+02          wc1  -5.0000E-01
+   net multiplication              1.0000E+00 0.0000          any termination   6.1181E+02          wc2  -2.5000E-01
+
+ computer time so far in this run     1.20 minutes            maximum number ever in bank         0
+ computer time in mcrun               1.19 minutes            bank overflows to backup file       0
+ source particles per minute            5.6374E+06
+ random numbers generated                466638850            most random numbers used was        8303 in history     6233523
+
+ range of sampled source weights = 1.0000E+00 to 1.0000E+00
+1neutron  activity in each cell                                                                         print table 126
+
+                       tracks     population   collisions   collisions     number        flux        average      average
+              cell    entering                               * weight     weighted     weighted   track weight   track mfp
+                                                          (per history)    energy       energy     (relative)      (cm)
+
+        1       10      828199       388420        86529    9.2357E-03   6.7029E-05   6.6552E-02   8.6791E-01   1.1505E+03
+        2       11     1602150       395284        34775    4.6534E-03   5.9101E-05   5.9463E-02   8.6376E-01   9.9733E+00
+        3       12     2306366      1532530     41173529    4.8769E+00   1.0632E-04   1.0837E-01   8.8049E-01   6.8535E-01
+        4       14     8171069      6734001            0    0.0000E+00   5.5194E-03   3.9846E-01   9.9266E-01   0.0000E+00
+
+           total      12907784      9050235     41294833    4.8908E+00
+
+1tally        4        nps =     6734001
++                                   absorcoes no gas por cm3 (N_abs x sigma_a)                                 
+           tally type 4    track length estimate of particle flux.                             
+           particle(s): neutrons 
+
+           volumes 
+                   cell:      10                                                                                   
+                         6.08049E+02
+ 
+ cell  10                                                                                                                              
+ multiplier bin:   1.58620E-05         5          -2                                                                                   
+                 1.50206E-05 0.0033
+
+
+ ===================================================================================================================================
+
+           results of 10 statistical checks for the estimated answer for the tally fluctuation chart (tfc) bin of tally        4
+
+ tfc bin     --mean--      ---------relative error---------      ----variance of the variance----      --figure of merit--     -pdf-
+ behavior    behavior      value   decrease   decrease rate      value   decrease   decrease rate       value     behavior     slope
+
+ desired      random       <0.10      yes      1/sqrt(nps)       <0.10      yes        1/nps           constant    random      >3.00
+ observed    increase       0.00      yes          yes            0.00      yes         yes            constant    random      10.00
+ passed?         no          yes      yes          yes             yes      yes         yes               yes        yes         yes
+
+ ===================================================================================================================================
+
+
+ warning.  the tally in the tally fluctuation chart bin did not pass  1 of the 10 statistical checks.
+
+1analysis of the results in the tally fluctuation chart bin (tfc) for tally 4 with nps = 6734001             print table 160
+
+
+ normed average tally per history  = 1.50206E-05          unnormed average tally per history  = 9.13324E-03
+ estimated tally relative error    = 0.0033               estimated variance of the variance  = 0.0000
+ relative error from zero tallies  = 0.0016               relative error from nonzero scores  = 0.0029
+
+ number of nonzero history tallies =      388420          efficiency for the nonzero tallies  = 0.0577
+ history number of largest  tally  =     5217918          largest  unnormalized history tally = 4.74785E+00
+ (largest  tally)/(average tally)  = 5.19843E+02          (largest  tally)/(avg nonzero tally)= 2.99848E+01
+
+ (confidence interval shift)/mean  = 0.0000               shifted confidence interval center  = 1.50207E-05
+
+
+ if the largest  history score sampled so far were to occur on the next history, the tfc bin quantities would change as follows:
+
+      estimated quantities           value at nps           value at nps+1           value(nps+1)/value(nps)-1.
+
+      mean                            1.50206E-05             1.50217E-05                     0.000077
+      relative error                  3.31822E-03             3.31886E-03                     0.000192
+      variance of the variance        3.31051E-05             3.33596E-05                     0.007687
+      shifted center                  1.50207E-05             1.50207E-05                     0.000000
+      figure of merit                 7.60312E+04             7.60020E+04                    -0.000385
+
+ the estimated slope of the 197 largest  tallies starting at  2.32127E+00 appears to be decreasing at least exponentially.
+ the large score tail of the empirical history score probability density function appears to have no unsampled regions.
+
+ fom = (histories/minute)*(f(x) signal-to-noise ratio)**2 = (5.637E+06)*( 1.161E-01)**2 = (5.637E+06)*(1.349E-02) = 7.603E+04
+
+1unnormed tally density for tally 4          nonzero tally mean(m) = 1.583E-01   nps = 6734001               print table 161
+
+ abscissa              ordinate   log plot of tally probability density function in tally fluctuation chart bin(d=decade,slope=10.0)
+  tally  number num den log den:d---------d----------d----------d----------d----------d----------d----------d---------d----------d--
+ 1.58-08      1 2.54+01   1.405 **********|**********|**********|**********|**********|**********|**********|*********|****      |  
+ 2.51-08      2 3.20+01   1.506 **********|**********|**********|**********|**********|**********|**********|*********|*****     |  
+ 3.98-08      4 4.04+01   1.607 **********|**********|**********|**********|**********|**********|**********|*********|******    |  
+ 6.31-08      5 3.19+01   1.504 **********|**********|**********|**********|**********|**********|**********|*********|*****     |  
+ 1.00-07      2 8.05+00   0.906 **********|**********|**********|**********|**********|**********|**********|*********|          |  
+ 1.58-07      2 5.08+00   0.706 **********|**********|**********|**********|**********|**********|**********|*******  |          |  
+ 2.51-07     15 2.40+01   1.381 **********|**********|**********|**********|**********|**********|**********|*********|****      |  
+ 3.98-07     12 1.21+01   1.084 **********|**********|**********|**********|**********|**********|**********|*********|*         |  
+ 6.31-07     28 1.79+01   1.252 **********|**********|**********|**********|**********|**********|**********|*********|***       |  
+ 1.00-06     55 2.21+01   1.345 **********|**********|**********|**********|**********|**********|**********|*********|****      |  
+ 1.58-06     64 1.62+01   1.211 **********|**********|**********|**********|**********|**********|**********|*********|**        |  
+ 2.51-06    138 2.21+01   1.345 **********|**********|**********|**********|**********|**********|**********|*********|****      |  
+ 3.98-06    233 2.36+01   1.372 **********|**********|**********|**********|**********|**********|**********|*********|****      |  
+ 6.31-06    356 2.27+01   1.356 **********|**********|**********|**********|**********|**********|**********|*********|****      |  
+ 1.00-05    627 2.52+01   1.402 **********|**********|**********|**********|**********|**********|**********|*********|****      |  
+ 1.58-05   1125 2.86+01   1.456 **********|**********|**********|**********|**********|**********|**********|*********|*****     |  
+ 2.51-05   2374 3.80+01   1.580 **********|**********|**********|**********|**********|**********|**********|*********|******    |  
+ 3.98-05   5446 5.50+01   1.741 **********|**********|**********|**********|**********|**********|**********|*********|********  |  
+ 6.31-05  17288 1.10+02   2.042 **********|**********|**********|**********|**********|**********|**********|*********|**********|  
+ 1.00-04  40479 1.63+02   2.212 **********|**********|**********|**********|**********|**********|**********|*********|**********|**
+ 1.58-04  24078 6.11+01   1.786 **********|**********|**********|**********|**********|**********|**********|*********|********  |  
+ 2.51-04  18861 3.02+01   1.480 **********|**********|**********|**********|**********|**********|**********|*********|*****     |  
+ 3.98-04  14254 1.44+01   1.159 **********|**********|**********|**********|**********|**********|**********|*********|*         |  
+ 6.31-04  12523 7.99+00   0.902 **********|**********|**********|**********|**********|**********|**********|*********|          |  
+ 1.00-03  11544 4.65+00   0.667 **********|**********|**********|**********|**********|**********|**********|******   |          |  
+ 1.58-03  10728 2.72+00   0.435 **********|**********|**********|**********|**********|**********|**********|****     |          |  
+ 2.51-03  10334 1.66+00   0.219 **********|**********|**********|**********|**********|**********|**********|*        |          |  
+ 3.98-03   9857 9.96-01  -0.002 **********|**********|**********|**********|**********|**********|**********|         |          |  
+ 6.31-03   9485 6.05-01  -0.218 **********|**********|**********|**********|**********|**********|*******   |         |          |  
+ 1.00-02   9202 3.70-01  -0.431 **********|**********|**********|**********|**********|**********|*****     |         |          |  
+ 1.58-02   9322 2.37-01  -0.626 **********|**********|**********|**********|**********|**********|***       |         |          |  
+ 2.51-02   9453 1.51-01  -0.820 **********|**********|**********|**********|**********|**********|*         |         |          |  
+ 3.98-02  10155 1.03-01  -0.989 **********|**********|**********|**********|**********|**********|          |         |          |  
+ 6.31-02  12109 7.72-02  -1.112 **********|**********|**********|**********|**********|********* |          |         |          |  
+ 1.00-01  15919 6.41-02  -1.193 **********|**********|**********|**********|**********|********  |          |         |          |  
+ 1.58-01  22240 5.65-02  -1.248 mmmmmmmmmm|mmmmmmmmmm|mmmmmmmmmm|mmmmmmmmmm|mmmmmmmmmm|mmmmmmm   |          |         |          |  
+ 2.51-01  26252 4.21-02  -1.376 **********|**********|**********|**********|**********|******    |          |         |          |  
+ 3.98-01  28416 2.87-02  -1.542 **********|**********|**********|**********|**********|****      |          |         |          |  
+ 6.31-01  26556 1.69-02  -1.771 **********|**********|**********|**********|**********|*         |          |         |          |  
+ 1.00+00  18859 7.59-03  -2.120 **********|**********|**********|**********|********* |          |          |         |          |  
+ 1.58+00   8204 2.08-03  -2.681 **********|**********|**********|**********|**        |          |          |         |          |  
+ 2.51+00   1713 2.74-04  -3.562 **********|**********|**********|****      |          |          |          |         |          |  
+ 3.98+00     99 1.00-05  -5.000 **********|**********|          |          |          |          |          |         |          |  
+ 5.01+00      1 1.44-07  -6.841 *         |          |          |          |          |          |          |         |          |  
+  total  388420 5.77-02         d---------d----------d----------d----------d----------d----------d----------d---------d----------d--
+
+1tally       14        nps =     6734001
++                                   fluxo no gas                                                               
+           tally type 4    track length estimate of particle flux.      units   1/cm**2        
+           particle(s): neutrons 
+
+           volumes 
+                   cell:      10                                                                                   
+                         6.08049E+02
+ 
+ cell  10                                                                                                                              
+                 7.65668E-04 0.0020
+
+
+ ===================================================================================================================================
+
+           results of 10 statistical checks for the estimated answer for the tally fluctuation chart (tfc) bin of tally       14
+
+ tfc bin     --mean--      ---------relative error---------      ----variance of the variance----      --figure of merit--     -pdf-
+ behavior    behavior      value   decrease   decrease rate      value   decrease   decrease rate       value     behavior     slope
+
+ desired      random       <0.10      yes      1/sqrt(nps)       <0.10      yes        1/nps           constant    random      >3.00
+ observed     random        0.00      yes          yes            0.00      yes         yes            constant    random      10.00
+ passed?        yes          yes      yes          yes             yes      yes         yes               yes        yes         yes
+
+ ===================================================================================================================================
+
+
+ this tally meets the statistical criteria used to form confidence intervals: check the tally fluctuation chart to verify.
+ the results in other bins associated with this tally may not meet these statistical criteria.
+
+ ----- estimated confidence intervals:  -----
+
+ estimated asymmetric confidence interval(1,2,3 sigma): 7.6412E-04 to 7.6722E-04; 7.6256E-04 to 7.6878E-04; 7.6101E-04 to 7.7033E-04
+ estimated  symmetric confidence interval(1,2,3 sigma): 7.6411E-04 to 7.6722E-04; 7.6256E-04 to 7.6878E-04; 7.6101E-04 to 7.7033E-04
+
+1analysis of the results in the tally fluctuation chart bin (tfc) for tally 14 with nps = 6734001            print table 160
+
+
+ normed average tally per history  = 7.65668E-04          unnormed average tally per history  = 4.65564E-01
+ estimated tally relative error    = 0.0020               estimated variance of the variance  = 0.0000
+ relative error from zero tallies  = 0.0016               relative error from nonzero scores  = 0.0013
+
+ number of nonzero history tallies =      388420          efficiency for the nonzero tallies  = 0.0577
+ history number of largest  tally  =     1495005          largest  unnormalized history tally = 7.41215E+01
+ (largest  tally)/(average tally)  = 1.59208E+02          (largest  tally)/(avg nonzero tally)= 9.18319E+00
+
+ (confidence interval shift)/mean  = 0.0000               shifted confidence interval center  = 7.65671E-04
+
+
+ if the largest  history score sampled so far were to occur on the next history, the tfc bin quantities would change as follows:
+
+      estimated quantities           value at nps           value at nps+1           value(nps+1)/value(nps)-1.
+
+      mean                            7.65668E-04             7.65686E-04                     0.000023
+      relative error                  2.02950E-03             2.02959E-03                     0.000043
+      variance of the variance        1.21291E-05             1.21438E-05                     0.001207
+      shifted center                  7.65671E-04             7.65671E-04                     0.000000
+      figure of merit                 2.03248E+05             2.03230E+05                    -0.000087
+
+ the estimated slope of the 198 largest  tallies starting at  4.93273E+01 appears to be decreasing at least exponentially.
+ the large score tail of the empirical history score probability density function appears to have no unsampled regions.
+
+ fom = (histories/minute)*(f(x) signal-to-noise ratio)**2 = (5.637E+06)*( 1.899E-01)**2 = (5.637E+06)*(3.605E-02) = 2.032E+05
+
+1status of the statistical checks used to form confidence intervals for the mean for each tally bin
+
+
+ tally   result of statistical checks for the tfc bin (the first check not passed is listed) and error magnitude check for all bins
+
+        4   missed  1 of 10 tfc bin checks: the estimated mean has a trend during the last half of the problem                        
+         passed all bin error check:     1 tally bins all have relative errors less than 0.10 with no zero bins
+
+       14   passed the 10 statistical checks for the tally fluctuation chart bin result               
+         passed all bin error check:     1 tally bins all have relative errors less than 0.10 with no zero bins
+
+
+ the 10 statistical checks are only for the tally fluctuation chart bin and do not apply to other tally bins.
+
+ warning.       1 of the     2 tally fluctuation chart bins did not pass all 10 statistical checks.
+1tally fluctuation charts                              
+
+                            tally        4                          tally       14
+          nps      mean     error   vov  slope    fom      mean     error   vov  slope    fom
+       512000   1.4811E-05 0.0121 0.0004 10.0   77262   7.6318E-04 0.0074 0.0002 10.0  206124
+      1024000   1.4844E-05 0.0085 0.0002 10.0   75196   7.6317E-04 0.0052 0.0001 10.0  200911
+      1536000   1.4897E-05 0.0069 0.0001 10.0   76121   7.6419E-04 0.0043 0.0001 10.0  202849
+      2048000   1.4839E-05 0.0060 0.0001 10.0   76178   7.6134E-04 0.0037 0.0000 10.0  203343
+      2560000   1.4818E-05 0.0054 0.0001 10.0   75310   7.5989E-04 0.0033 0.0000 10.0  201456
+      3072000   1.4842E-05 0.0049 0.0001 10.0   75431   7.6022E-04 0.0030 0.0000 10.0  201981
+      3584000   1.4883E-05 0.0046 0.0001 10.0   75152   7.6169E-04 0.0028 0.0000 10.0  200932
+      4096000   1.4938E-05 0.0043 0.0001 10.0   75541   7.6320E-04 0.0026 0.0000 10.0  201725
+      4608000   1.4975E-05 0.0040 0.0000 10.0   75692   7.6463E-04 0.0025 0.0000 10.0  202326
+      5120000   1.4980E-05 0.0038 0.0000 10.0   76007   7.6528E-04 0.0023 0.0000 10.0  203295
+      5632000   1.5011E-05 0.0036 0.0000 10.0   76059   7.6556E-04 0.0022 0.0000 10.0  203464
+      6144000   1.5011E-05 0.0035 0.0000 10.0   75658   7.6520E-04 0.0021 0.0000 10.0  202450
+      6656000   1.5014E-05 0.0033 0.0000 10.0   75911   7.6563E-04 0.0020 0.0000 10.0  203026
+      6734001   1.5021E-05 0.0033 0.0000 10.0   76031   7.6567E-04 0.0020 0.0000 10.0  203248
+
+ ***********************************************************************************************************************
+
+ dump no.    2 on file runtpe.h5     nps =     6734001     coll =       41294833     ctm =        1.19   nrn =        
+ 466638850
+ tally data written to file mctal
+
+         3 warning messages so far.
+
+
+ run terminated when     6734001  particle histories were done.
+
+ computer time =    1.20 minutes
+
+ mcnp6 version 6.3.0 01/26/23                     10/10/26 04:23:51                     probid =  10/10/26 04:22:38 

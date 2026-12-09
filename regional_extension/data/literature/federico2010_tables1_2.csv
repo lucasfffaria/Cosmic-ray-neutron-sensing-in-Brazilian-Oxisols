@@ -1,0 +1,8 @@
+# Federico, C.A., Goncalez, O.L., Fonseca, E.S., Martin, I.M., Caldas, L.V.E., 2010. Radiation Measurements 45, 1526-1528. Tables 1 and 2 (measurements of 2009, Bonner spheres with 6LiI(Eu), MAXED unfolding).
+# Total flux in 1e-2 n cm-2 s-1; EXPACS v2.15 with a ground water fraction of 0.10/0.15/0.20. Long counter (modified Hanson-McKibben, pointing to the zenith) in counts/s.
+# Rc and solar potential: computed by the authors with EXPACS 2.15 (the potential of EXPACS 2.15 is not the same quantity as the FFP of PARMA 4.10). Exact dates not reported (2009).
+location;lat;lon;altitude_m;Rc_GV;solar_potential_MV;measured_flux;error;EXPACS_g010;EXPACS_g015;EXPACS_g020;long_counter_cps;long_counter_error
+Ilhabela-SP;-23.85;-45.42;20;9.7;228;2.95;0.11;1.06;0.96;0.89;0.0459;0.0111
+Sao Jose dos Campos-SP;-23.15;-45.51;680;9.9;228;3.53;0.08;1.83;1.65;1.54;0.0501;0.0017
+Itajuba-MG;-22.50;-45.50;1840;10;228;4.52;0.24;4.38;3.95;3.68;0.1156;0.0056
+Itatiaia-RJ;-22.20;-44.40;2400;10;238;6.39;0.15;6.42;5.79;5.39;0.1580;0.0220
